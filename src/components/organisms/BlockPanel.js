@@ -12,7 +12,10 @@ export const BlockPanel = ({ block, index, selected, ctx }) =>
     </div>
   </div>`;
 
-/** Behavior: clicking an expansion shows its matches; clicking it again or "back" returns to standings. */
+/**
+ * Behavior: clicking an expansion shows its matches; clicking it again or "back" returns to standings.
+ * Returns a small controller so the page can read and restore the open expansion after a data refresh.
+ */
 export function bindBlockPanel(panel, block, ctx) {
   const view = panel.querySelector(".view");
   const items = () => panel.querySelectorAll(".exp");
@@ -31,15 +34,38 @@ export function bindBlockPanel(panel, block, ctx) {
     show(StandingsTable({ block, players: ctx.players, rewards: ctx.rewards }));
   };
 
+  const showExpansion = (item) => {
+    items().forEach((x) => x.classList.toggle("is-selected", x === item));
+    show(MatchList({ expansion: block.expansions[item.dataset.expansion], players: ctx.players, format: ctx.format, rewards: ctx.rewards }));
+  };
+
   panel.addEventListener("click", (e) => {
     const item = e.target.closest(".exp");
     if (item && !item.disabled) {
       if (item.classList.contains("is-selected")) return showStandings();
-      items().forEach((x) => x.classList.toggle("is-selected", x === item));
-      show(MatchList({ expansion: block.expansions[item.dataset.expansion], players: ctx.players, format: ctx.format, rewards: ctx.rewards }));
+      showExpansion(item);
       if (window.innerWidth < 860) view.scrollIntoView({ behavior: "smooth", block: "start" });
       return;
     }
     if (e.target.closest('[data-action="back"]')) showStandings();
   });
+
+  const body = () => view.querySelector(".view-body");
+  return {
+    /** Name of the open expansion (null = standings) and how far the right panel is scrolled. */
+    getState() {
+      const selected = panel.querySelector(".exp.is-selected");
+      return {
+        expansion: selected ? block.expansions[selected.dataset.expansion].name : null,
+        scrollTop: body()?.scrollTop ?? 0,
+      };
+    },
+    /** Reopens the same expansion (looked up by name) if it is still clickable. */
+    setState({ expansion, scrollTop }) {
+      const index = block.expansions.findIndex((x) => x.name === expansion);
+      const item = index >= 0 ? panel.querySelector(`.exp[data-expansion="${index}"]`) : null;
+      if (item && !item.disabled) showExpansion(item);
+      if (body()) body().scrollTop = scrollTop;
+    },
+  };
 }

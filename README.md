@@ -18,10 +18,11 @@ styles/                    CSS według poziomów atomic design
   base.css · atoms.css · molecules.css · organisms.css · templates.css
   main.css                 importuje wszystko w kolejności
 src/
-  main.js                  start: wczytuje dane i renderuje stronę
+  main.js                  start: wczytuje dane, renderuje stronę i włącza automatyczne odświeżanie
   locale/pl.js             wszystkie polskie teksty interfejsu
   lib/                     html.js (szablony z auto-escape), data.js (ładowanie i składanie JSON),
-                           validate.js (wykrywanie pomyłek), scoring.js (punktacja)
+                           validate.js (wykrywanie pomyłek), scoring.js (punktacja),
+                           liveReload.js (automatyczne odświeżanie danych)
   components/
     atoms/                 PokeBall, BadgeDot, Rank, Avatar, StatusPill, Score, ProgressBar, Button, DiffValue
     molecules/             RotationSlot, SectionHead, TabButton, ExpansionItem, MatchRow, StandingsRow, ViewHead, RuleCard
@@ -120,6 +121,18 @@ Logika jest w `src/lib/scoring.js`.
 Przy podglądzie lokalnym (localhost) na górze strony pojawia się czerwony pasek „Data warnings”, jeśli w danych
 jest literówka: nieznany gracz, zła nazwa w `current`, zły format wyniku, remis, zdublowany mecz itp.
 Na GitHub Pages te ostrzeżenia są tylko w konsoli przeglądarki (F12).
+
+### Automatyczne odświeżanie
+Otwarta strona sama pobiera dane co **60 sekund** i od razu po powrocie na kartę przeglądarki,
+więc gracze nie muszą jej przeładowywać. Po wypchnięciu zmian na GitHuba (publikacja trwa zwykle ok. minuty)
+nowe wyniki pojawią się u wszystkich najpóźniej po kolejnej minucie.
+- Strona przerysowuje się **tylko wtedy, gdy dane naprawdę się zmieniły**. Zostaje ta sama zakładka bloku,
+  ten sam otwarty dodatek i to samo przewinięcie. Kto oglądał aktualny blok, a zaczął się nowy, przechodzi na nowy.
+- Gdy karta jest w tle (inna karta, zminimalizowana przeglądarka, zablokowany telefon), strona niczego nie pobiera.
+- Jeśli plik jest uszkodzony albo niepełny (literówka w JSON, brak pliku bloku dopisanego do `blocks`),
+  strona zostaje przy ostatnich dobrych danych i spróbuje znowu za minutę. Błąd widać w konsoli (F12).
+- Każde sprawdzenie to kilka małych plików JSON (kilkadziesiąt KB), z dopiskiem `?t=…`, żeby ominąć pamięć podręczną.
+  Odstęp zmienisz w `src/lib/liveReload.js` (`REFRESH_SECONDS`).
 
 ## Uruchomienie lokalnie
 

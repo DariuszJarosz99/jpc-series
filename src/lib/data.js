@@ -17,11 +17,19 @@
 import { validate } from "./validate.js";
 import { isComplete, boosterPacks, DEFAULT_BOX } from "./scoring.js";
 
-async function loadJson(path) {
-  const res = await fetch(path, { cache: "no-cache" });
+/**
+ * Downloads a file as text. "?t=" + no-store skip every cache (browser and the GitHub Pages CDN),
+ * so a fresh commit shows up on the next check.
+ */
+async function fetchText(path) {
+  const res = await fetch(`${path}?t=${Date.now()}`, { cache: "no-store" });
   if (!res.ok) throw new Error(`Could not load ${path} (${res.status})`);
+  return res.text();
+}
+
+function parseJson(text, path) {
   try {
-    return await res.json();
+    return JSON.parse(text);
   } catch (e) {
     throw new Error(`Invalid JSON in ${path}: ${e.message}`);
   }
@@ -80,14 +88,29 @@ function findCurrentBlock(blocks) {
   return 0;
 }
 
+/**
+ * Downloads and prepares all data. Throws if any file is missing, is not valid JSON
+ * or does not have the expected shape, so a half-saved file never replaces good data.
+ * `signature` is the raw text of every file: equal signatures = nothing changed.
+ */
 export async function loadData() {
-  const season = await loadJson("data/season.json");
-  const rawBlocks = await Promise.all(
-    season.blocks.map(async (id) => ({ id, block: await loadJson(`data/blocks/${id}.json`) }))
-  );
+  const seasonText = await fetchText("data/season.json");
+  const season = parseJson(seasonText, "data/season.json");
+  if (!Array.isArray(season.blocks)) throw new Error('data/season.json: "blocks" should be a list of block files.');
+
+  const blockTexts = await Promise.all(season.blocks.map((id) => fetchText(`data/blocks/${id}.json`)));
+  const rawBlocks = season.blocks.map((id, i) => {
+    const path = `data/blocks/${id}.json`;
+    const block = parseJson(blockTexts[i], path);
+    if (!Array.isArray(block.expansions)) throw new Error(`${path}: "expansions" should be a list.`);
+    return { id, block };
+  });
 
   const warnings = validate({ season, blocks: rawBlocks });
   const blocks = rawBlocks.map(({ id, block }) => buildBlock(id, block, season.players, season.box || DEFAULT_BOX));
 
-  return { season, blocks, currentBlockIndex: findCurrentBlock(blocks), warnings };
+  return {
+    season, blocks, currentBlockIndex: findCurrentBlock(blocks), warnings,
+    signature: [seasonText, ...blockTexts].join("\u0000"),
+  };
 }

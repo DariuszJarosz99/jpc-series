@@ -10,6 +10,7 @@ export const BlockTabs = ({ blocks, ctx, active = 0 }) =>
     ${blocks.map((block, index) => BlockPanel({ block, index, selected: index === active, ctx }))}
   </div>`;
 
+/** Behavior of the tabs. Returns a controller to read and restore the view state (open tab, open expansions, scroll). */
 export function bindBlockTabs(root, { blocks, ctx }) {
   const tabs = [...root.querySelectorAll(".tab")];
   const panels = [...root.querySelectorAll(".tab-panel")];
@@ -36,5 +37,20 @@ export function bindBlockTabs(root, { blocks, ctx }) {
   const opened = tabs.find((t) => t.getAttribute("aria-selected") === "true");
   if (opened) tablist.scrollLeft = opened.offsetLeft - tablist.offsetLeft - 40;
 
-  panels.forEach((p) => bindBlockPanel(p, blocks[p.dataset.block], ctx));
+  const controllers = panels.map((p) => bindBlockPanel(p, blocks[p.dataset.block], ctx));
+
+  return {
+    getState() {
+      const open = tabs.findIndex((t) => t.getAttribute("aria-selected") === "true");
+      const panelStates = {};
+      controllers.forEach((c, i) => { panelStates[blocks[i].id] = c.getState(); });
+      return { blockId: blocks[open]?.id ?? null, tabsScroll: tablist.scrollLeft, panels: panelStates };
+    },
+    setState({ blockId, tabsScroll, panels: panelStates }) {
+      const index = blocks.findIndex((b) => b.id === blockId);
+      if (index >= 0) select(tabs[index]);
+      tablist.scrollLeft = tabsScroll;
+      controllers.forEach((c, i) => { const s = panelStates[blocks[i].id]; if (s) c.setState(s); });
+    },
+  };
 }

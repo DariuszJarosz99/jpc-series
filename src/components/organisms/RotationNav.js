@@ -39,12 +39,13 @@ function measureNames(nav) {
 /**
  * Rotation behavior: long names scroll on hover; when the row scrolls, the arrows move it
  * by one slot and it starts with the current expansion in view.
+ * Returns a controller to read and restore how far the row is scrolled (used after a data refresh).
  */
 export function bindRotationNav(nav) {
   measureNames(nav);
   document.fonts?.ready.then(() => measureNames(nav)); // widths change once the display font loads
   const row = nav.querySelector(".rotation__slots--scroll");
-  if (!row) return;
+  if (!row) return { getScroll: () => 0, setScroll() {} };
   const prev = nav.querySelector('[data-action="rotation-prev"]');
   const next = nav.querySelector('[data-action="rotation-next"]');
   // Distance between two neighbouring slots = one step
@@ -67,4 +68,8 @@ export function bindRotationNav(nav) {
     row.scrollLeft = Math.max(0, (index - visible + 1) * s);
   }
   sync();
+  return {
+    getScroll: () => row.scrollLeft,
+    setScroll(left) { row.scrollLeft = left; sync(); },
+  };
 }

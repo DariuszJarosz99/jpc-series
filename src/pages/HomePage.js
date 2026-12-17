@@ -4,8 +4,13 @@ import { RotationNav, bindRotationNav, Hero, BlockTabs, bindBlockTabs, RulesList
 import { t } from "../locale/pl.js";
 import { rewardsFrom } from "../lib/scoring.js";
 
-/** Home page: feeds data into organisms, places them in the template and wires up behavior. */
-export function renderHomePage(root, data) {
+/**
+ * Home page: feeds data into organisms, places them in the template and wires up behavior.
+ * `previous` is the view state returned by getState() of the last render: after a data refresh
+ * the page comes back with the same tab, open expansion and scroll positions.
+ * Returns { getState }.
+ */
+export function renderHomePage(root, data, previous = null) {
   const { season, blocks, currentBlockIndex } = data;
   const { players, rules } = season;
   // How many expansions fit at once: rotation slots and the minimum height of the expansion list
@@ -28,6 +33,27 @@ export function renderHomePage(root, data) {
     footer: SiteFooter({ text: season.footer }),
   }));
 
-  bindRotationNav(root.querySelector(".rotation-nav"));
-  bindBlockTabs(root.querySelector(".block-tabs"), { blocks, ctx });
+  const rotation = bindRotationNav(root.querySelector(".rotation-nav"));
+  const tabs = bindBlockTabs(root.querySelector(".block-tabs"), { blocks, ctx });
+  const currentExpansion = currentBlock.expansions.find((e) => e.status === "current")?.name ?? null;
+
+  if (previous) {
+    const view = { ...previous.tabs };
+    // Someone who was simply watching the current block follows it when a new block starts
+    if (view.blockId === previous.currentBlockId) view.blockId = currentBlock.id;
+    tabs.setState(view);
+    // Keep the rotation where it was, unless the current expansion moved on (then show the new one)
+    if (previous.currentExpansion === currentExpansion) rotation.setScroll(previous.rotationScroll);
+    window.scrollTo(0, previous.pageScroll);
+  }
+
+  return {
+    getState: () => ({
+      currentBlockId: currentBlock.id,
+      currentExpansion,
+      rotationScroll: rotation.getScroll(),
+      tabs: tabs.getState(),
+      pageScroll: window.scrollY,
+    }),
+  };
 }
