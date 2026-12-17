@@ -1,0 +1,88 @@
+{
+  "name": "Blok 16",
+  "current": null,
+  "rerolls": { "Darek": 1, "Czesiu": 1, "Gibi": 1, "Rudy": 1, "Marcin": 1 },
+  "expansions": [
+    { "name": "Primal Clash", "logo": "img/logos/primal-clash.png", "cards": 164, "core": true },
+    { "name": "Double Crisis", "logo": "img/logos/double-crisis.png", "cards": 34, "core": true },
+    { "name": "Roaring Skies", "logo": "img/logos/roaring-skies.png", "cards": 110, "core": true },
+    { "name": "Ancient Origins", "logo": "img/logos/ancient-origins.png", "cards": 100, "core": true },
+    { "name": "BREAKthrough", "logo": "img/logos/breakthrough.png", "cards": 164, "core": true },
+    { "name": "BREAKpoint", "logo": "img/logos/breakpoint.png", "cards": 123, "core": true },
+    { "name": "Generations", "logo": "img/logos/generations.png", "cards": 115, "core": true },
+    { "name": "Fates Collide", "logo": "img/logos/fates-collide.png", "cards": 125, "core": true },
+    { "name": "Steam Siege", "logo": "img/logos/steam-siege.png", "cards": 116, "core": true },
+    {
+      "name": "Evolutions",
+      "logo": "img/logos/xy-evolutions.png",
+      "cards": 113,
+      "matches": [
+        ["Darek",  "Czesiu", ""],
+        ["Darek",  "Gibi",   ""],
+        ["Darek",  "Rudy",   ""],
+        ["Darek",  "Marcin", ""],
+        ["Czesiu", "Gibi",   ""],
+        ["Czesiu", "Rudy",   ""],
+        ["Czesiu", "Marcin", ""],
+        ["Gibi",   "Rudy",   ""],
+        ["Gibi",   "Marcin", ""],
+        ["Rudy",   "Marcin", ""]
+      ],
+      "tiebreakers": []
+    },
+    {
+      "name": "Sun & Moon",
+      "logo": "img/logos/sun-and-moon.png",
+      "cards": 163,
+      "matches": [
+        ["Darek",  "Czesiu", ""],
+        ["Darek",  "Gibi",   ""],
+        ["Darek",  "Rudy",   ""],
+        ["Darek",  "Marcin", ""],
+        ["Czesiu", "Gibi",   ""],
+        ["Czesiu", "Rudy",   ""],
+        ["Czesiu", "Marcin", ""],
+        ["Gibi",   "Rudy",   ""],
+        ["Gibi",   "Marcin", ""],
+        ["Rudy",   "Marcin", ""]
+      ],
+      "tiebreakers": []
+    },
+    {
+      "name": "Guardians Rising",
+      "logo": "img/logos/guardians-rising.png",
+      "cards": 169,
+      "matches": [
+        ["Darek",  "Czesiu", ""],
+        ["Darek",  "Gibi",   ""],
+        ["Darek",  "Rudy",   ""],
+        ["Darek",  "Marcin", ""],
+        ["Czesiu", "Gibi",   ""],
+        ["Czesiu", "Rudy",   ""],
+        ["Czesiu", "Marcin", ""],
+        ["Gibi",   "Rudy",   ""],
+        ["Gibi",   "Marcin", ""],
+        ["Rudy",   "Marcin", ""]
+      ],
+      "tiebreakers": []
+    },
+    {
+      "name": "Burning Shadows",
+      "logo": "img/logos/burning-shadows.png",
+      "cards": 169,
+      "matches": [
+        ["Darek",  "Czesiu", ""],
+        ["Darek",  "Gibi",   ""],
+        ["Darek",  "Rudy",   ""],
+        ["Darek",  "Marcin", ""],
+        ["Czesiu", "Gibi",   ""],
+        ["Czesiu", "Rudy",   ""],
+        ["Czesiu", "Marcin", ""],
+        ["Gibi",   "Rudy",   ""],
+        ["Gibi",   "Marcin", ""],
+        ["Rudy",   "Marcin", ""]
+      ],
+      "tiebreakers": []
+    }
+  ]
+}

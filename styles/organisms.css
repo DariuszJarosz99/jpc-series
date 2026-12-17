@@ -1,0 +1,101 @@
+/* ===== Organisms ===== */
+
+/* RotationNav */
+.rotation-nav { position: sticky; top: 0; z-index: 50;
+  background: linear-gradient(180deg, rgba(13,20,38,.97), rgba(9,14,28,.95)); backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--line); box-shadow: 0 8px 30px rgba(0,0,0,.45); }
+.rotation-nav::after { content: ""; position: absolute; left: 0; right: 0; bottom: -3px; height: 3px;
+  background: linear-gradient(90deg, var(--red) 0 33%, var(--yellow) 33% 66%, var(--blue) 66%); }
+.rotation { max-width: var(--content-width); margin: 0 auto; padding: 12px 20px; display: flex; align-items: center; gap: 18px; }
+.rotation__label { flex: 0 0 auto; display: flex; flex-direction: column; line-height: 1; }
+.rotation__label span { font-size: .7rem; text-transform: uppercase; color: var(--yellow); font-weight: 700; letter-spacing: .2em; }
+.rotation__label strong { font: 700 1.5rem var(--font-display); text-transform: uppercase; letter-spacing: .04em; }
+/* Up to --slots expansions: as many tiles as expansions, spaced like a full row and centered */
+.rotation__slots { flex: 1; display: grid; grid-template-columns: repeat(var(--count, 8), minmax(0, 92px)); justify-content: center;
+  gap: 10px max(10px, calc((100% - var(--slots, 8) * 92px) / (var(--slots, 8) - 1))); }
+/* More expansions than slots: the row scrolls sideways, moved with the arrow buttons */
+.rotation__track { flex: 1; min-width: 0; display: flex; align-items: center; gap: 8px; }
+.rotation__slots--scroll { min-width: 0; grid-template-columns: none; grid-auto-flow: column; justify-content: start;
+  grid-auto-columns: 92px; column-gap: max(10px, calc((100% - var(--slots, 8) * 92px) / (var(--slots, 8) - 1)));
+  overflow-x: auto; scrollbar-width: none; padding: 4px 0; margin: -4px 0; }
+.rotation__slots--scroll::-webkit-scrollbar { display: none; }
+
+/* Hero */
+.hero { text-align: center; margin-bottom: 48px; }
+.hero__eyebrow { color: var(--yellow); font-weight: 600; letter-spacing: .3em; font-size: .8rem; text-transform: uppercase; }
+.hero h1 { font-size: clamp(2.4rem, 6vw, 4.2rem); line-height: 1; margin-top: 6px; }
+.hero h1 em { font-style: normal; color: var(--yellow); }
+.hero p { color: var(--muted); margin-top: 10px; }
+
+/* BlockTabs / BlockPanel */
+/* Many blocks: the tab row scrolls sideways instead of wrapping */
+.tabs { display: flex; gap: 6px; border-bottom: 1px solid var(--line); overflow-x: auto; overflow-y: hidden;
+  scrollbar-width: thin; scrollbar-color: var(--line-strong) transparent; }
+.tabs .tab { flex: none; white-space: nowrap; }
+.tab-panel { background: var(--panel); border: 1px solid var(--line); border-top: none;
+  border-radius: 0 var(--radius-lg) var(--radius-lg) var(--radius-lg); padding: 8px 8px 4px; }
+.block-grid { display: grid; grid-template-columns: 320px 1fr; gap: 16px; padding: 14px; }
+.view { scroll-margin-top: 140px; display: flex; flex-direction: column; min-width: 0;
+  contain: size; /* height comes from the expansion list on the left, never from the content */ }
+/* Right panel: the header (.view-top) stays still, only .view-body scrolls */
+.view-top { flex: none; }
+.view-top .progress { margin-bottom: 8px; }
+.view-body { flex: 1; min-height: 0; overflow-y: auto; padding-right: 6px;
+  scrollbar-width: thin; scrollbar-color: var(--line-strong) transparent; }
+.view-body.is-scrollable { overscroll-behavior: contain; }
+.view .side-title { margin-top: 14px; }
+
+/* ExpansionResult */
+.expansion-result { background: linear-gradient(180deg, rgba(255,203,5,.08), transparent); border: 1px solid rgba(255,203,5,.35);
+  border-radius: var(--radius-md); padding: 8px 10px 2px; margin: 4px 4px 6px; }
+.expansion-result .side-title { color: var(--yellow); margin-top: 4px; }
+.expansion-result--live { border-color: var(--line); background: none; }
+.expansion-result--live .side-title { color: var(--muted); }
+.standings--compact td { padding: 8px 12px; }
+
+/* ExpansionList */
+.side-title { font: 700 .8rem var(--font-display); text-transform: uppercase; letter-spacing: .14em; color: var(--muted); margin: 2px 4px 10px; }
+.exp-list { display: flex; flex-direction: column; gap: 8px; list-style: none;
+  /* always room for --min-rows expansions (empty below when fewer), grows when there are more */
+  min-height: calc(var(--min-rows, 8) * var(--exp-height) + (var(--min-rows, 8) - 1) * 8px); }
+
+/* StandingsTable */
+.standings { width: 100%; border-collapse: separate; border-spacing: 0 6px; }
+.standings th { font: 700 .8rem var(--font-display); text-transform: uppercase; letter-spacing: .12em; color: var(--muted); text-align: left; padding: 8px 14px; }
+.standings td { background: var(--panel2); padding: 12px 14px; font-weight: 500; }
+.standings td:first-child { border-radius: var(--radius) 0 0 var(--radius); }
+.standings td:last-child { border-radius: 0 var(--radius) var(--radius) 0; }
+.standings .num-col { text-align: center; width: 70px; }
+.standings .num-col--wide { width: 110px; }
+.standings .pts { text-align: center; width: 70px; font: 800 1.35rem var(--font-display); color: var(--yellow); }
+.standings th.pts { font-size: .8rem; color: var(--muted); }
+.standings .packs { text-align: center; width: 80px; font: 700 1.1rem var(--font-display); color: var(--text); }
+.standings th.packs { font-size: .8rem; color: var(--muted); white-space: nowrap; }
+
+/* MatchList */
+.matches { display: flex; flex-direction: column; gap: 6px; }
+.matches--tiebreakers .match { border: 1px dashed rgba(255,203,5,.4); }
+
+/* RulesList */
+.rules-doc { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius-lg); }
+.rules-doc__intro { padding: 24px 28px; border-bottom: 1px solid var(--line); font-size: 1.02rem; line-height: 1.7;
+  display: grid; gap: 10px; }
+.rules-doc__intro p:first-child { color: var(--text); }
+.rules-doc__intro p + p { color: var(--muted); }
+@media (max-width: 860px) { .rules-doc__intro { padding: 18px; } }
+
+/* SiteFooter */
+.site-footer { text-align: center; color: var(--muted); font-size: .8rem; padding: 24px; border-top: 1px solid var(--line); }
+
+@media (max-width: 860px) {
+  .rotation { flex-direction: column; align-items: stretch; gap: 8px; padding: 10px 12px; }
+  .rotation__label { flex-direction: row; align-items: baseline; gap: 8px; }
+  .rotation__label strong { font-size: 1.1rem; }
+  .rotation__slots { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 4px; }
+  .rotation__track .arrow-btn { display: none; } /* on phones the row is swiped */
+  .block-grid { grid-template-columns: 1fr; padding: 10px; }
+  .exp-list { min-height: 0; }
+  .view { contain: none; }
+  .view-body { overflow: visible; padding-right: 0; }
+  .standings td, .standings th { padding: 10px 8px; }
+}

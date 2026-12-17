@@ -1,0 +1,84 @@
+{
+  "name": "Blok 6",
+  "current": null,
+  "rerolls": { "Darek": 1, "Czesiu": 1, "Gibi": 1, "Rudy": 1, "Marcin": 1 },
+  "expansions": [
+    { "name": "EX Hidden Legends", "logo": "img/logos/hidden-legends.png", "cards": 102, "core": true },
+    { "name": "EX FireRed & LeafGreen", "logo": "img/logos/firered-leafgreen.png", "cards": 116, "core": true },
+    { "name": "EX Team Rocket Returns", "logo": "img/logos/team-rocket-returns.png", "cards": 111, "core": true },
+    { "name": "EX Deoxys", "logo": "img/logos/deoxys.png", "cards": 108, "core": true },
+    { "name": "EX Emerald", "logo": "img/logos/emerald.png", "cards": 107, "core": true },
+    {
+      "name": "EX Unseen Forces",
+      "logo": "img/logos/unseen-forces.png",
+      "cards": 145,
+      "matches": [
+        ["Darek",  "Czesiu", ""],
+        ["Darek",  "Gibi",   ""],
+        ["Darek",  "Rudy",   ""],
+        ["Darek",  "Marcin", ""],
+        ["Czesiu", "Gibi",   ""],
+        ["Czesiu", "Rudy",   ""],
+        ["Czesiu", "Marcin", ""],
+        ["Gibi",   "Rudy",   ""],
+        ["Gibi",   "Marcin", ""],
+        ["Rudy",   "Marcin", ""]
+      ],
+      "tiebreakers": []
+    },
+    {
+      "name": "EX Delta Species",
+      "logo": "img/logos/delta-species.png",
+      "cards": 114,
+      "matches": [
+        ["Darek",  "Czesiu", ""],
+        ["Darek",  "Gibi",   ""],
+        ["Darek",  "Rudy",   ""],
+        ["Darek",  "Marcin", ""],
+        ["Czesiu", "Gibi",   ""],
+        ["Czesiu", "Rudy",   ""],
+        ["Czesiu", "Marcin", ""],
+        ["Gibi",   "Rudy",   ""],
+        ["Gibi",   "Marcin", ""],
+        ["Rudy",   "Marcin", ""]
+      ],
+      "tiebreakers": []
+    },
+    {
+      "name": "EX Legend Maker",
+      "logo": "img/logos/legend-maker.png",
+      "cards": 93,
+      "matches": [
+        ["Darek",  "Czesiu", ""],
+        ["Darek",  "Gibi",   ""],
+        ["Darek",  "Rudy",   ""],
+        ["Darek",  "Marcin", ""],
+        ["Czesiu", "Gibi",   ""],
+        ["Czesiu", "Rudy",   ""],
+        ["Czesiu", "Marcin", ""],
+        ["Gibi",   "Rudy",   ""],
+        ["Gibi",   "Marcin", ""],
+        ["Rudy",   "Marcin", ""]
+      ],
+      "tiebreakers": []
+    },
+    {
+      "name": "EX Holon Phantoms",
+      "logo": "img/logos/holon-phantoms.png",
+      "cards": 111,
+      "matches": [
+        ["Darek",  "Czesiu", ""],
+        ["Darek",  "Gibi",   ""],
+        ["Darek",  "Rudy",   ""],
+        ["Darek",  "Marcin", ""],
+        ["Czesiu", "Gibi",   ""],
+        ["Czesiu", "Rudy",   ""],
+        ["Czesiu", "Marcin", ""],
+        ["Gibi",   "Rudy",   ""],
+        ["Gibi",   "Marcin", ""],
+        ["Rudy",   "Marcin", ""]
+      ],
+      "tiebreakers": []
+    }
+  ]
+}

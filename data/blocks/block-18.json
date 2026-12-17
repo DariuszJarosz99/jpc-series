@@ -1,0 +1,105 @@
+{
+  "name": "Blok 18",
+  "current": null,
+  "rerolls": { "Darek": 1, "Czesiu": 1, "Gibi": 1, "Rudy": 1, "Marcin": 1 },
+  "expansions": [
+    { "name": "Sun & Moon", "logo": "img/logos/sun-and-moon.png", "cards": 163, "core": true },
+    { "name": "Guardians Rising", "logo": "img/logos/guardians-rising.png", "cards": 169, "core": true },
+    { "name": "Burning Shadows", "logo": "img/logos/burning-shadows.png", "cards": 169, "core": true },
+    { "name": "Shining Legends", "logo": "img/logos/shining-legends.png", "cards": 78, "core": true },
+    { "name": "Crimson Invasion", "logo": "img/logos/crimson-invasion.png", "cards": 124, "core": true },
+    { "name": "Ultra Prism", "logo": "img/logos/ultra-prism.png", "cards": 173, "core": true },
+    { "name": "Forbidden Light", "logo": "img/logos/forbidden-light.png", "cards": 146, "core": true },
+    { "name": "Celestial Storm", "logo": "img/logos/celestial-storm.png", "cards": 183, "core": true },
+    {
+      "name": "Dragon Majesty",
+      "logo": "img/logos/dragon-majesty.png",
+      "cards": 78,
+      "matches": [
+        ["Darek",  "Czesiu", ""],
+        ["Darek",  "Gibi",   ""],
+        ["Darek",  "Rudy",   ""],
+        ["Darek",  "Marcin", ""],
+        ["Czesiu", "Gibi",   ""],
+        ["Czesiu", "Rudy",   ""],
+        ["Czesiu", "Marcin", ""],
+        ["Gibi",   "Rudy",   ""],
+        ["Gibi",   "Marcin", ""],
+        ["Rudy",   "Marcin", ""]
+      ],
+      "tiebreakers": []
+    },
+    {
+      "name": "Lost Thunder",
+      "logo": "img/logos/lost-thunder.png",
+      "cards": 236,
+      "matches": [
+        ["Darek",  "Czesiu", ""],
+        ["Darek",  "Gibi",   ""],
+        ["Darek",  "Rudy",   ""],
+        ["Darek",  "Marcin", ""],
+        ["Czesiu", "Gibi",   ""],
+        ["Czesiu", "Rudy",   ""],
+        ["Czesiu", "Marcin", ""],
+        ["Gibi",   "Rudy",   ""],
+        ["Gibi",   "Marcin", ""],
+        ["Rudy",   "Marcin", ""]
+      ],
+      "tiebreakers": []
+    },
+    {
+      "name": "Team Up",
+      "logo": "img/logos/team-up.png",
+      "cards": 196,
+      "matches": [
+        ["Darek",  "Czesiu", ""],
+        ["Darek",  "Gibi",   ""],
+        ["Darek",  "Rudy",   ""],
+        ["Darek",  "Marcin", ""],
+        ["Czesiu", "Gibi",   ""],
+        ["Czesiu", "Rudy",   ""],
+        ["Czesiu", "Marcin", ""],
+        ["Gibi",   "Rudy",   ""],
+        ["Gibi",   "Marcin", ""],
+        ["Rudy",   "Marcin", ""]
+      ],
+      "tiebreakers": []
+    },
+    {
+      "name": "Detective Pikachu",
+      "logo": "img/logos/detective-pikachu.png",
+      "cards": 18,
+      "matches": [
+        ["Darek",  "Czesiu", ""],
+        ["Darek",  "Gibi",   ""],
+        ["Darek",  "Rudy",   ""],
+        ["Darek",  "Marcin", ""],
+        ["Czesiu", "Gibi",   ""],
+        ["Czesiu", "Rudy",   ""],
+        ["Czesiu", "Marcin", ""],
+        ["Gibi",   "Rudy",   ""],
+        ["Gibi",   "Marcin", ""],
+        ["Rudy",   "Marcin", ""]
+      ],
+      "tiebreakers": []
+    },
+    {
+      "name": "Unbroken Bonds",
+      "logo": "img/logos/unbroken-bonds.png",
+      "cards": 234,
+      "matches": [
+        ["Darek",  "Czesiu", ""],
+        ["Darek",  "Gibi",   ""],
+        ["Darek",  "Rudy",   ""],
+        ["Darek",  "Marcin", ""],
+        ["Czesiu", "Gibi",   ""],
+        ["Czesiu", "Rudy",   ""],
+        ["Czesiu", "Marcin", ""],
+        ["Gibi",   "Rudy",   ""],
+        ["Gibi",   "Marcin", ""],
+        ["Rudy",   "Marcin", ""]
+      ],
+      "tiebreakers": []
+    }
+  ]
+}

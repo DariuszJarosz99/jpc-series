@@ -1,0 +1,106 @@
+{
+  "name": "Blok 17",
+  "current": null,
+  "rerolls": { "Darek": 1, "Czesiu": 1, "Gibi": 1, "Rudy": 1, "Marcin": 1 },
+  "expansions": [
+    { "name": "BREAKthrough", "logo": "img/logos/breakthrough.png", "cards": 164, "core": true },
+    { "name": "BREAKpoint", "logo": "img/logos/breakpoint.png", "cards": 123, "core": true },
+    { "name": "Generations", "logo": "img/logos/generations.png", "cards": 115, "core": true },
+    { "name": "Fates Collide", "logo": "img/logos/fates-collide.png", "cards": 125, "core": true },
+    { "name": "Steam Siege", "logo": "img/logos/steam-siege.png", "cards": 116, "core": true },
+    { "name": "Evolutions", "logo": "img/logos/xy-evolutions.png", "cards": 113, "core": true },
+    { "name": "Sun & Moon", "logo": "img/logos/sun-and-moon.png", "cards": 163, "core": true },
+    { "name": "Guardians Rising", "logo": "img/logos/guardians-rising.png", "cards": 169, "core": true },
+    { "name": "Burning Shadows", "logo": "img/logos/burning-shadows.png", "cards": 169, "core": true },
+    {
+      "name": "Shining Legends",
+      "logo": "img/logos/shining-legends.png",
+      "cards": 78,
+      "matches": [
+        ["Darek",  "Czesiu", ""],
+        ["Darek",  "Gibi",   ""],
+        ["Darek",  "Rudy",   ""],
+        ["Darek",  "Marcin", ""],
+        ["Czesiu", "Gibi",   ""],
+        ["Czesiu", "Rudy",   ""],
+        ["Czesiu", "Marcin", ""],
+        ["Gibi",   "Rudy",   ""],
+        ["Gibi",   "Marcin", ""],
+        ["Rudy",   "Marcin", ""]
+      ],
+      "tiebreakers": []
+    },
+    {
+      "name": "Crimson Invasion",
+      "logo": "img/logos/crimson-invasion.png",
+      "cards": 124,
+      "matches": [
+        ["Darek",  "Czesiu", ""],
+        ["Darek",  "Gibi",   ""],
+        ["Darek",  "Rudy",   ""],
+        ["Darek",  "Marcin", ""],
+        ["Czesiu", "Gibi",   ""],
+        ["Czesiu", "Rudy",   ""],
+        ["Czesiu", "Marcin", ""],
+        ["Gibi",   "Rudy",   ""],
+        ["Gibi",   "Marcin", ""],
+        ["Rudy",   "Marcin", ""]
+      ],
+      "tiebreakers": []
+    },
+    {
+      "name": "Ultra Prism",
+      "logo": "img/logos/ultra-prism.png",
+      "cards": 173,
+      "matches": [
+        ["Darek",  "Czesiu", ""],
+        ["Darek",  "Gibi",   ""],
+        ["Darek",  "Rudy",   ""],
+        ["Darek",  "Marcin", ""],
+        ["Czesiu", "Gibi",   ""],
+        ["Czesiu", "Rudy",   ""],
+        ["Czesiu", "Marcin", ""],
+        ["Gibi",   "Rudy",   ""],
+        ["Gibi",   "Marcin", ""],
+        ["Rudy",   "Marcin", ""]
+      ],
+      "tiebreakers": []
+    },
+    {
+      "name": "Forbidden Light",
+      "logo": "img/logos/forbidden-light.png",
+      "cards": 146,
+      "matches": [
+        ["Darek",  "Czesiu", ""],
+        ["Darek",  "Gibi",   ""],
+        ["Darek",  "Rudy",   ""],
+        ["Darek",  "Marcin", ""],
+        ["Czesiu", "Gibi",   ""],
+        ["Czesiu", "Rudy",   ""],
+        ["Czesiu", "Marcin", ""],
+        ["Gibi",   "Rudy",   ""],
+        ["Gibi",   "Marcin", ""],
+        ["Rudy",   "Marcin", ""]
+      ],
+      "tiebreakers": []
+    },
+    {
+      "name": "Celestial Storm",
+      "logo": "img/logos/celestial-storm.png",
+      "cards": 183,
+      "matches": [
+        ["Darek",  "Czesiu", ""],
+        ["Darek",  "Gibi",   ""],
+        ["Darek",  "Rudy",   ""],
+        ["Darek",  "Marcin", ""],
+        ["Czesiu", "Gibi",   ""],
+        ["Czesiu", "Rudy",   ""],
+        ["Czesiu", "Marcin", ""],
+        ["Gibi",   "Rudy",   ""],
+        ["Gibi",   "Marcin", ""],
+        ["Rudy",   "Marcin", ""]
+      ],
+      "tiebreakers": []
+    }
+  ]
+}

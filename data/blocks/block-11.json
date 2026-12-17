@@ -1,0 +1,85 @@
+{
+  "name": "Blok 11",
+  "current": null,
+  "rerolls": { "Darek": 1, "Czesiu": 1, "Gibi": 1, "Rudy": 1, "Marcin": 1 },
+  "expansions": [
+    { "name": "HeartGold & SoulSilver", "logo": "", "cards": 124, "core": true },
+    { "name": "Unleashed", "logo": "img/logos/unleashed.png", "cards": 96, "core": true },
+    { "name": "Undaunted", "logo": "img/logos/undaunted.png", "cards": 91, "core": true },
+    { "name": "Triumphant", "logo": "img/logos/triumphant.png", "cards": 103, "core": true },
+    { "name": "Call of Legends", "logo": "img/logos/call-of-legends.png", "cards": 106, "core": true },
+    { "name": "Black & White", "logo": "img/logos/black-and-white.png", "cards": 115, "core": true },
+    {
+      "name": "Emerging Powers",
+      "logo": "img/logos/emerging-powers.png",
+      "cards": 98,
+      "matches": [
+        ["Darek",  "Czesiu", ""],
+        ["Darek",  "Gibi",   ""],
+        ["Darek",  "Rudy",   ""],
+        ["Darek",  "Marcin", ""],
+        ["Czesiu", "Gibi",   ""],
+        ["Czesiu", "Rudy",   ""],
+        ["Czesiu", "Marcin", ""],
+        ["Gibi",   "Rudy",   ""],
+        ["Gibi",   "Marcin", ""],
+        ["Rudy",   "Marcin", ""]
+      ],
+      "tiebreakers": []
+    },
+    {
+      "name": "Noble Victories",
+      "logo": "img/logos/noble-victories.png",
+      "cards": 102,
+      "matches": [
+        ["Darek",  "Czesiu", ""],
+        ["Darek",  "Gibi",   ""],
+        ["Darek",  "Rudy",   ""],
+        ["Darek",  "Marcin", ""],
+        ["Czesiu", "Gibi",   ""],
+        ["Czesiu", "Rudy",   ""],
+        ["Czesiu", "Marcin", ""],
+        ["Gibi",   "Rudy",   ""],
+        ["Gibi",   "Marcin", ""],
+        ["Rudy",   "Marcin", ""]
+      ],
+      "tiebreakers": []
+    },
+    {
+      "name": "Next Destinies",
+      "logo": "img/logos/next-destinies.png",
+      "cards": 103,
+      "matches": [
+        ["Darek",  "Czesiu", ""],
+        ["Darek",  "Gibi",   ""],
+        ["Darek",  "Rudy",   ""],
+        ["Darek",  "Marcin", ""],
+        ["Czesiu", "Gibi",   ""],
+        ["Czesiu", "Rudy",   ""],
+        ["Czesiu", "Marcin", ""],
+        ["Gibi",   "Rudy",   ""],
+        ["Gibi",   "Marcin", ""],
+        ["Rudy",   "Marcin", ""]
+      ],
+      "tiebreakers": []
+    },
+    {
+      "name": "Dark Explorers",
+      "logo": "img/logos/dark-explorers.png",
+      "cards": 111,
+      "matches": [
+        ["Darek",  "Czesiu", ""],
+        ["Darek",  "Gibi",   ""],
+        ["Darek",  "Rudy",   ""],
+        ["Darek",  "Marcin", ""],
+        ["Czesiu", "Gibi",   ""],
+        ["Czesiu", "Rudy",   ""],
+        ["Czesiu", "Marcin", ""],
+        ["Gibi",   "Rudy",   ""],
+        ["Gibi",   "Marcin", ""],
+        ["Rudy",   "Marcin", ""]
+      ],
+      "tiebreakers": []
+    }
+  ]
+}

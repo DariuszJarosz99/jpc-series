@@ -1,0 +1,18 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  background:
+    radial-gradient(1200px 500px at 50% -200px, rgba(59,111,224,.25), transparent 70%),
+    radial-gradient(800px 400px at 100% 40%, rgba(227,53,13,.08), transparent 70%),
+    var(--bg);
+  color: var(--text); font-family: var(--font-body); line-height: 1.5; min-height: 100vh;
+}
+h1, h2, h3 { font-family: var(--font-display); text-transform: uppercase; letter-spacing: .04em; }
+button { font: inherit; }
+[hidden] { display: none !important; }
+.load-error { max-width: 600px; margin: 80px auto; padding: 20px; text-align: center; color: var(--muted);
+  border: 1px solid var(--line); border-radius: var(--radius-lg); background: var(--panel); }
+@media (max-width: 860px) { .hide-sm { display: none; } }
+.data-warnings { position: relative; z-index: 60; background: #3a1d0d; border-bottom: 2px solid var(--red); color: #ffd9c9;
+  padding: 10px 20px; font-size: .85rem; }
+.data-warnings ul { margin: 6px 0 0 18px; }

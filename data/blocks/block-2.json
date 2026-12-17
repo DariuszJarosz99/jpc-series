@@ -1,0 +1,66 @@
+{
+  "name": "Neo",
+  "current": "",
+  "rerolls": { "Darek": 1, "Czesiu": 1, "Gibi": 1, "Rudy": 1, "Marcin": 1 },
+  "expansions": [
+    { "name": "Team Rocket", "logo": "img/logos/team-rocket.png", "cards": 83, "core": true },
+    { "name": "Gym Heroes", "logo": "img/logos/gym-heroes.png", "cards": 132, "core": true },
+    { "name": "Gym Challenge", "logo": "img/logos/gym-challenge.png", "cards": 132, "core": true },
+    { "name": "Neo Genesis", "logo": "img/logos/neo-genesis.png", "cards": 111, "core": true },
+    { "name": "Neo Discovery", "logo": "img/logos/neo-discovery.png", "cards": 75, "core": true },
+    {
+      "name": "Neo Revelation",
+      "logo": "img/logos/neo-revelation.png",
+      "cards": 66,
+      "matches": [
+        ["Darek",  "Czesiu", ""],
+        ["Darek",  "Gibi",   ""],
+        ["Darek",  "Rudy",   ""],
+        ["Darek",  "Marcin", ""],
+        ["Czesiu", "Gibi",   ""],
+        ["Czesiu", "Rudy",   ""],
+        ["Czesiu", "Marcin", ""],
+        ["Gibi",   "Rudy",   ""],
+        ["Gibi",   "Marcin", ""],
+        ["Rudy",   "Marcin", ""]
+      ],
+      "tiebreakers": []
+    },
+    {
+      "name": "Neo Destiny",
+      "logo": "img/logos/neo-destiny.png",
+      "cards": 113,
+      "matches": [
+        ["Darek",  "Czesiu", ""],
+        ["Darek",  "Gibi",   ""],
+        ["Darek",  "Rudy",   ""],
+        ["Darek",  "Marcin", ""],
+        ["Czesiu", "Gibi",   ""],
+        ["Czesiu", "Rudy",   ""],
+        ["Czesiu", "Marcin", ""],
+        ["Gibi",   "Rudy",   ""],
+        ["Gibi",   "Marcin", ""],
+        ["Rudy",   "Marcin", ""]
+      ],
+      "tiebreakers": []
+    },
+    {
+      "name": "Legendary Collection",
+      "logo": "img/logos/legendary-collection.png",
+      "cards": 110,
+      "matches": [
+        ["Darek",  "Czesiu", ""],
+        ["Darek",  "Gibi",   ""],
+        ["Darek",  "Rudy",   ""],
+        ["Darek",  "Marcin", ""],
+        ["Czesiu", "Gibi",   ""],
+        ["Czesiu", "Rudy",   ""],
+        ["Czesiu", "Marcin", ""],
+        ["Gibi",   "Rudy",   ""],
+        ["Gibi",   "Marcin", ""],
+        ["Rudy",   "Marcin", ""]
+      ],
+      "tiebreakers": []
+    }
+  ]
+}

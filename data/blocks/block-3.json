@@ -1,0 +1,66 @@
+{
+  "name": "E-Card",
+  "current": null,
+  "rerolls": { "Darek": 1, "Czesiu": 1, "Gibi": 1, "Rudy": 1, "Marcin": 1 },
+  "expansions": [
+    { "name": "Neo Genesis", "logo": "img/logos/neo-genesis.png", "cards": 111, "core": true },
+    { "name": "Neo Discovery", "logo": "img/logos/neo-discovery.png", "cards": 75, "core": true },
+    { "name": "Neo Revelation", "logo": "img/logos/neo-revelation.png", "cards": 66, "core": true },
+    { "name": "Neo Destiny", "logo": "img/logos/neo-destiny.png", "cards": 113, "core": true },
+    { "name": "Legendary Collection", "logo": "img/logos/legendary-collection.png", "cards": 110, "core": true },
+    {
+      "name": "Expedition",
+      "logo": "img/logos/expedition.png",
+      "cards": 165,
+      "matches": [
+        ["Darek",  "Czesiu", ""],
+        ["Darek",  "Gibi",   ""],
+        ["Darek",  "Rudy",   ""],
+        ["Darek",  "Marcin", ""],
+        ["Czesiu", "Gibi",   ""],
+        ["Czesiu", "Rudy",   ""],
+        ["Czesiu", "Marcin", ""],
+        ["Gibi",   "Rudy",   ""],
+        ["Gibi",   "Marcin", ""],
+        ["Rudy",   "Marcin", ""]
+      ],
+      "tiebreakers": []
+    },
+    {
+      "name": "Aquapolis",
+      "logo": "img/logos/aquapolis.png",
+      "cards": 182,
+      "matches": [
+        ["Darek",  "Czesiu", ""],
+        ["Darek",  "Gibi",   ""],
+        ["Darek",  "Rudy",   ""],
+        ["Darek",  "Marcin", ""],
+        ["Czesiu", "Gibi",   ""],
+        ["Czesiu", "Rudy",   ""],
+        ["Czesiu", "Marcin", ""],
+        ["Gibi",   "Rudy",   ""],
+        ["Gibi",   "Marcin", ""],
+        ["Rudy",   "Marcin", ""]
+      ],
+      "tiebreakers": []
+    },
+    {
+      "name": "Skyridge",
+      "logo": "img/logos/skyridge.png",
+      "cards": 182,
+      "matches": [
+        ["Darek",  "Czesiu", ""],
+        ["Darek",  "Gibi",   ""],
+        ["Darek",  "Rudy",   ""],
+        ["Darek",  "Marcin", ""],
+        ["Czesiu", "Gibi",   ""],
+        ["Czesiu", "Rudy",   ""],
+        ["Czesiu", "Marcin", ""],
+        ["Gibi",   "Rudy",   ""],
+        ["Gibi",   "Marcin", ""],
+        ["Rudy",   "Marcin", ""]
+      ],
+      "tiebreakers": []
+    }
+  ]
+}

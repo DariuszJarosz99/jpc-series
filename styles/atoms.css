@@ -1,0 +1,52 @@
+/* ===== Atoms ===== */
+
+/* PokeBall */
+.pokeball { display: block; aspect-ratio: 1; border-radius: 50%; position: relative; border: 2px solid var(--ball); }
+.pokeball::before { content: ""; position: absolute; left: -2px; right: -2px; top: calc(50% - 1px); height: 2px; background: var(--ball); }
+.pokeball--lg { width: 42%; opacity: .7; }
+.pokeball--lg::after { content: ""; position: absolute; width: 30%; aspect-ratio: 1; border-radius: 50%; left: 35%; top: 35%;
+  background: var(--panel); border: 2px solid var(--ball); }
+.pokeball--sm { width: 22px; border-color: #3a4a70; }
+.pokeball--sm::before { background: #3a4a70; }
+
+/* BadgeDot */
+.badge-dot { width: 12px; height: 12px; border-radius: 50%; background: var(--yellow); box-shadow: 0 0 12px var(--yellow); }
+
+/* Rank */
+.rank { display: inline-grid; place-items: center; width: 32px; height: 32px; border-radius: var(--radius);
+  font: 800 1.1rem var(--font-display); background: #1d2a4b; }
+
+/* Avatar */
+.avatar { width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center;
+  font: 700 .85rem var(--font-display); background: linear-gradient(135deg, var(--blue), #1b2f66); }
+
+/* StatusPill */
+.status { font: 700 .7rem var(--font-display); text-transform: uppercase; letter-spacing: .1em;
+  padding: 3px 8px; border-radius: 99px; white-space: nowrap; }
+
+/* Score */
+.score { font: 800 1.3rem var(--font-display); display: flex; gap: 6px; align-items: center; justify-content: center;
+  min-width: 76px; background: var(--inset); border-radius: var(--radius-sm); padding: 2px 10px; }
+.score .w { color: var(--pos); } .score .l { color: var(--neg); } .score .sep { color: var(--faint); }
+.score--pending { font: 700 .75rem var(--font-display); letter-spacing: .1em; color: var(--muted); text-transform: uppercase; padding: 6px 10px; }
+
+/* ProgressBar */
+.progress { height: 4px; background: #1b2643; border-radius: 4px; margin: 0 4px 12px; overflow: hidden; }
+.progress i { display: block; height: 100%; background: var(--yellow); }
+
+/* Button */
+.btn-outline { display: inline-flex; align-items: center; gap: 6px; line-height: 1; font: 700 .9rem/1 var(--font-display); text-transform: uppercase; letter-spacing: .06em; background: transparent;
+  color: var(--yellow); border: 1px solid rgba(255,203,5,.4); border-radius: var(--radius); padding: 6px 12px; cursor: pointer; }
+.btn-outline:hover { background: rgba(255,203,5,.1); }
+.btn-outline__icon { width: 14px; height: 14px; flex: none; }
+.btn-outline span { padding-top: 1px; }
+
+/* DiffValue */
+.gd-pos { color: var(--pos); } .gd-neg { color: var(--neg); }
+
+/* ArrowButton */
+.arrow-btn { flex: none; width: 32px; height: 32px; display: grid; place-items: center; border-radius: var(--radius);
+  border: 1px solid var(--line-strong); background: var(--panel); color: var(--yellow); cursor: pointer; transition: background .15s, opacity .15s; }
+.arrow-btn svg { width: 16px; height: 16px; }
+.arrow-btn:hover:not(:disabled) { background: rgba(255,203,5,.1); }
+.arrow-btn:disabled { opacity: .3; cursor: default; }

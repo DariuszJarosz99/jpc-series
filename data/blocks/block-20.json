@@ -1,0 +1,123 @@
+{
+  "name": "Blok 20",
+  "current": null,
+  "rerolls": { "Darek": 2, "Czesiu": 2, "Gibi": 2, "Rudy": 2, "Marcin": 2 },
+  "expansions": [
+    { "name": "Team Up", "logo": "img/logos/team-up.png", "cards": 196, "core": true },
+    { "name": "Detective Pikachu", "logo": "img/logos/detective-pikachu.png", "cards": 18, "core": true },
+    { "name": "Unbroken Bonds", "logo": "img/logos/unbroken-bonds.png", "cards": 234, "core": true },
+    { "name": "Unified Minds", "logo": "img/logos/unified-minds.png", "cards": 258, "core": true },
+    { "name": "Hidden Fates", "logo": "img/logos/hidden-fates.png", "cards": 163, "core": true },
+    { "name": "Cosmic Eclipse", "logo": "img/logos/cosmic-eclipse.png", "cards": 271, "core": true },
+    { "name": "Sword & Shield", "logo": "img/logos/sword-and-shield.png", "cards": 216, "core": true },
+    { "name": "Rebel Clash", "logo": "img/logos/rebel-clash.png", "cards": 209, "core": true },
+    {
+      "name": "Darkness Ablaze",
+      "logo": "img/logos/darkness-ablaze.png",
+      "cards": 201,
+      "matches": [
+        ["Darek",  "Czesiu", ""],
+        ["Darek",  "Gibi",   ""],
+        ["Darek",  "Rudy",   ""],
+        ["Darek",  "Marcin", ""],
+        ["Czesiu", "Gibi",   ""],
+        ["Czesiu", "Rudy",   ""],
+        ["Czesiu", "Marcin", ""],
+        ["Gibi",   "Rudy",   ""],
+        ["Gibi",   "Marcin", ""],
+        ["Rudy",   "Marcin", ""]
+      ],
+      "tiebreakers": []
+    },
+    {
+      "name": "Champion's Path",
+      "logo": "img/logos/champions-path.png",
+      "cards": 80,
+      "matches": [
+        ["Darek",  "Czesiu", ""],
+        ["Darek",  "Gibi",   ""],
+        ["Darek",  "Rudy",   ""],
+        ["Darek",  "Marcin", ""],
+        ["Czesiu", "Gibi",   ""],
+        ["Czesiu", "Rudy",   ""],
+        ["Czesiu", "Marcin", ""],
+        ["Gibi",   "Rudy",   ""],
+        ["Gibi",   "Marcin", ""],
+        ["Rudy",   "Marcin", ""]
+      ],
+      "tiebreakers": []
+    },
+    {
+      "name": "Vivid Voltage",
+      "logo": "img/logos/vivid-voltage.png",
+      "cards": 203,
+      "matches": [
+        ["Darek",  "Czesiu", ""],
+        ["Darek",  "Gibi",   ""],
+        ["Darek",  "Rudy",   ""],
+        ["Darek",  "Marcin", ""],
+        ["Czesiu", "Gibi",   ""],
+        ["Czesiu", "Rudy",   ""],
+        ["Czesiu", "Marcin", ""],
+        ["Gibi",   "Rudy",   ""],
+        ["Gibi",   "Marcin", ""],
+        ["Rudy",   "Marcin", ""]
+      ],
+      "tiebreakers": []
+    },
+    {
+      "name": "Shining Fates",
+      "logo": "img/logos/shining-fates.png",
+      "cards": 195,
+      "matches": [
+        ["Darek",  "Czesiu", ""],
+        ["Darek",  "Gibi",   ""],
+        ["Darek",  "Rudy",   ""],
+        ["Darek",  "Marcin", ""],
+        ["Czesiu", "Gibi",   ""],
+        ["Czesiu", "Rudy",   ""],
+        ["Czesiu", "Marcin", ""],
+        ["Gibi",   "Rudy",   ""],
+        ["Gibi",   "Marcin", ""],
+        ["Rudy",   "Marcin", ""]
+      ],
+      "tiebreakers": []
+    },
+    {
+      "name": "Battle Styles",
+      "logo": "img/logos/battle-styles.png",
+      "cards": 183,
+      "matches": [
+        ["Darek",  "Czesiu", ""],
+        ["Darek",  "Gibi",   ""],
+        ["Darek",  "Rudy",   ""],
+        ["Darek",  "Marcin", ""],
+        ["Czesiu", "Gibi",   ""],
+        ["Czesiu", "Rudy",   ""],
+        ["Czesiu", "Marcin", ""],
+        ["Gibi",   "Rudy",   ""],
+        ["Gibi",   "Marcin", ""],
+        ["Rudy",   "Marcin", ""]
+      ],
+      "tiebreakers": []
+    },
+    {
+      "name": "Chilling Reign",
+      "logo": "img/logos/chilling-reign.png",
+      "cards": 233,
+      "matches": [
+        ["Darek",  "Czesiu", ""],
+        ["Darek",  "Gibi",   ""],
+        ["Darek",  "Rudy",   ""],
+        ["Darek",  "Marcin", ""],
+        ["Czesiu", "Gibi",   ""],
+        ["Czesiu", "Rudy",   ""],
+        ["Czesiu", "Marcin", ""],
+        ["Gibi",   "Rudy",   ""],
+        ["Gibi",   "Marcin", ""],
+        ["Rudy",   "Marcin", ""]
+      ],
+      "tiebreakers": []
+    }
+  ]
+}

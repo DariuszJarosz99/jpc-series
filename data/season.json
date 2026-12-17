@@ -1,0 +1,159 @@
+{
+  "season": "Sezon 1",
+  "title": {
+    "before": "JPC",
+    "highlight": "Championship",
+    "after": "Series"
+  },
+  "description": "Aktualny stan rozgrywek, punktacja i zasady.",
+  "footer": "JPC Championship Series · FOR THE BARON!",
+  "format": "BO3",
+  "scoring": {
+    "win": 3,
+    "loss": 0
+  },
+  "visibleExpansions": 8,
+  "placementPoints": [
+    4,
+    3,
+    2,
+    1,
+    0
+  ],
+  "compensationPacks": [
+    0,
+    2,
+    4,
+    6,
+    8
+  ],
+  "box": {
+    "cards": 100,
+    "packs": 36
+  },
+  "players": [
+    "Darek",
+    "Czesiu",
+    "Gibi",
+    "Rudy",
+    "Marcin"
+  ],
+  "blocks": [
+    "block-1"
+  ],
+  "rules": {
+    "intro": [
+      "JPC Championship Series to potężna seria zmagań pomiędzy najlepszymi trenerami Pokémon TCG, jacy stąpali po tej planecie (z wyjątkiem Barona, wiadomo). W trakcie turnieju przechodzimy przez kolejne dodatki w kolejności, w jakiej się ukazywały. Każdy gracz zaczyna od zera i buduje talię wyłącznie z kart, które sam wyciągnie z paczek, a jego kolekcja rośnie z każdym kolejnym dodatkiem.",
+      "Sezon dzieli się na bloki, a każdy blok na dodatki. W każdym dodatku gracze otwierają określoną liczbę paczek i rozgrywają między sobą pojedynki. Zwycięzca bloku wyłaniany jest po jego zakończeniu, na podstawie wyników ze wszystkich dodatków wchodzących w jego skład."
+    ],
+    "sections": [
+      {
+        "title": "Blok",
+        "items": [
+          {
+            "title": "Dostępne dodatki",
+            "points": [
+              "Blok odpowiada jednej rotacji turniejowej Pokémon TCG i obejmuje wszystkie jej historyczne dodatki.",
+              "Dodatki rozgrywane są po kolei. Aktualny dodatek jest wskazany na pasku u góry strony.",
+              "W talii można używać wyłącznie kart z aktualnej rotacji, do aktualnego dodatku włącznie."
+            ]
+          },
+          {
+            "title": "Dodatki Core",
+            "points": [
+              "Dodatki, które wchodziły w skład poprzedniego bloku, są oznaczone jako Core.",
+              "Karty z dodatków Core pozostają w puli, ale dodatków tych nie rozgrywa się ponownie: nie mają pojedynków i nie są wliczane do punktacji."
+            ]
+          },
+          {
+            "title": "Punktacja i zwycięstwo",
+            "points": [
+              "Wynik bloku to suma punktów zdobytych we wszystkich rozegranych dodatkach danego bloku.",
+              "Po rozegraniu wszystkich dodatków blok zostaje zamknięty. Gracz z najwyższym wynikiem zostaje zwycięzcą bloku i otrzymuje specjalną odznakę bloku.",
+              "W przypadku równej liczby punktów gracze rozgrywają pojedynek dogrywkowy, który wyłania zwycięzcę bloku."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Dodatek",
+        "items": [
+          {
+            "title": "Pojedynki",
+            "points": [
+              "Dodatek kończy się, gdy każdy gracz rozegra pojedynek z każdym z przeciwników.",
+              "Pojedynek rozgrywany jest w formacie Best of 3, czyli do dwóch wygranych gier (maksymalnie 3 gry).",
+              "Dla uproszczenia w pojedynkach obowiązują najnowsze zasady gry Pokémon TCG."
+            ]
+          },
+          {
+            "title": "Punktacja i zwycięstwo",
+            "points": [
+              "O wyniku w dodatku decyduje wyłącznie liczba wygranych pojedynków. Wygrana 2:0 liczy się tak samo jak wygrana 2:1.",
+              "Miejsce w dodatku ustala się według liczby zwycięstw. Gracz z największą liczbą zwycięstw zajmuje pierwsze miejsce i otrzymuje najwięcej punktów.",
+              "Za pierwsze miejsce przysługuje n−1 punktów, gdzie n to liczba graczy. Przykładowo przy 5 graczach zwycięzca dodatku otrzymuje 4 punkty.",
+              "Każde kolejne miejsce otrzymuje o 1 punkt mniej. Ostatnie miejsce zawsze otrzymuje 0 punktów."
+            ]
+          },
+          {
+            "title": "Remisy i dogrywki",
+            "points": [
+              "Gracze z taką samą liczbą zwycięstw rozgrywają pojedynek dogrywkowy.",
+              "Pojedynki dogrywkowe nie są wliczane do liczby zwycięstw. Służą wyłącznie do ustalenia kolejności między remisującymi graczami."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Budowanie decku i pozyskiwanie kart",
+        "items": [
+          {
+            "title": "Pozyskiwanie kart",
+            "points": [
+              "Nowe karty można zdobyć na dwa sposoby: przez opening przy każdym dodatku oraz przez handicap packi przyznawane za wynik w dodatku.",
+              "Liczba paczek w openingu zależy od wielkości dodatku. Podstawą jest 36 paczek (1 box) na 100 kart, a liczbę paczek skaluje się proporcjonalnie do liczby kart w dodatku.",
+              "Liczba paczek dla każdego dodatku jest podana przy tym dodatku na liście bloku."
+            ]
+          },
+          {
+            "title": "Decki",
+            "points": [
+              "Decki muszą być zbudowane zgodnie z aktualnymi zasadami Pokémon TCG. Deck musi składać się dokładnie z 60 kart, w przeciwnym razie zostaje uznany za nielegalny. Sideboardy nie są dozwolone.",
+              "Deck może zawierać wyłącznie karty z aktualnego bloku, maksymalnie do aktywnego dodatku. Karta spoza dostępnej puli czyni deck nielegalnym.",
+              "Deck może zawierać maksymalnie 4 kopie jednej karty. Większa liczba kopii czyni deck nielegalnym.",
+              "Wykrycie nielegalnego decku oznacza automatyczną porażkę w danym pojedynku. Gracz, u którego wykryto nielegalny deck, może go poprawić przed kolejnymi pojedynkami.",
+              "Automatyczna porażka dotyczy wyłącznie pojedynku, w którym wykryto naruszenie. Wcześniejsze pojedynki wygrane nielegalnym deckiem pozostają ważne, a odpowiedzialność spada na przeciwnika, który nie był wystarczająco czujny."
+            ]
+          },
+          {
+            "title": "Handicap packi",
+            "points": [
+              "Aby wyrównać szanse graczy, którym nie dopisało szczęście w openingu, po zakończeniu dodatku przyznawane są handicap packi.",
+              "Liczba handicap packów zależy od zajętego miejsca: im niższe miejsce, tym więcej paczek.",
+              "Handicap packi służą do otwarcia dodatkowych paczek, które poszerzają pulę kart gracza. Można je otworzyć wyłącznie z dodatków danego bloku, maksymalnie do nowego aktualnego dodatku."
+            ]
+          },
+          {
+            "title": "Re-rolle",
+            "points": [
+              "Aby ograniczyć losowość, gracz może wykonać re-roll openingu. Re-roll można wykorzystać wyłącznie przy openingu głównym, nie przy handicap packach.",
+              "Liczba re-rolli zależy od liczby dodatków w bloku: każdemu graczowi przysługuje 1 re-roll na każde 3 dodatki. Przykładowo w bloku z 6 dodatkami każdy gracz ma 2 re-rolle.",
+              "Dodatki Core nie są wliczane przy ustalaniu liczby re-rolli."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Dodatkowe zasady",
+        "items": [
+          {
+            "title": "Karty holo",
+            "points": [
+              "Karty holo nie mają specjalnego traktowania i liczą się jak każda inna karta. Wynika to z tego, że w Pokémon TCG niektóre Pokémony były dostępne wyłącznie w wersji holo, inaczej niż w MTG."
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

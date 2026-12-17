@@ -1,0 +1,85 @@
+{
+  "name": "Blok 7",
+  "current": null,
+  "rerolls": { "Darek": 1, "Czesiu": 1, "Gibi": 1, "Rudy": 1, "Marcin": 1 },
+  "expansions": [
+    { "name": "EX Deoxys", "logo": "img/logos/deoxys.png", "cards": 108, "core": true },
+    { "name": "EX Emerald", "logo": "img/logos/emerald.png", "cards": 107, "core": true },
+    { "name": "EX Unseen Forces", "logo": "img/logos/unseen-forces.png", "cards": 145, "core": true },
+    { "name": "EX Delta Species", "logo": "img/logos/delta-species.png", "cards": 114, "core": true },
+    { "name": "EX Legend Maker", "logo": "img/logos/legend-maker.png", "cards": 93, "core": true },
+    { "name": "EX Holon Phantoms", "logo": "img/logos/holon-phantoms.png", "cards": 111, "core": true },
+    {
+      "name": "EX Crystal Guardians",
+      "logo": "img/logos/crystal-guardians.png",
+      "cards": 100,
+      "matches": [
+        ["Darek",  "Czesiu", ""],
+        ["Darek",  "Gibi",   ""],
+        ["Darek",  "Rudy",   ""],
+        ["Darek",  "Marcin", ""],
+        ["Czesiu", "Gibi",   ""],
+        ["Czesiu", "Rudy",   ""],
+        ["Czesiu", "Marcin", ""],
+        ["Gibi",   "Rudy",   ""],
+        ["Gibi",   "Marcin", ""],
+        ["Rudy",   "Marcin", ""]
+      ],
+      "tiebreakers": []
+    },
+    {
+      "name": "EX Dragon Frontiers",
+      "logo": "img/logos/dragon-frontiers.png",
+      "cards": 101,
+      "matches": [
+        ["Darek",  "Czesiu", ""],
+        ["Darek",  "Gibi",   ""],
+        ["Darek",  "Rudy",   ""],
+        ["Darek",  "Marcin", ""],
+        ["Czesiu", "Gibi",   ""],
+        ["Czesiu", "Rudy",   ""],
+        ["Czesiu", "Marcin", ""],
+        ["Gibi",   "Rudy",   ""],
+        ["Gibi",   "Marcin", ""],
+        ["Rudy",   "Marcin", ""]
+      ],
+      "tiebreakers": []
+    },
+    {
+      "name": "EX Power Keepers",
+      "logo": "img/logos/power-keepers.png",
+      "cards": 108,
+      "matches": [
+        ["Darek",  "Czesiu", ""],
+        ["Darek",  "Gibi",   ""],
+        ["Darek",  "Rudy",   ""],
+        ["Darek",  "Marcin", ""],
+        ["Czesiu", "Gibi",   ""],
+        ["Czesiu", "Rudy",   ""],
+        ["Czesiu", "Marcin", ""],
+        ["Gibi",   "Rudy",   ""],
+        ["Gibi",   "Marcin", ""],
+        ["Rudy",   "Marcin", ""]
+      ],
+      "tiebreakers": []
+    },
+    {
+      "name": "Diamond & Pearl",
+      "logo": "img/logos/diamond-and-pearl.png",
+      "cards": 130,
+      "matches": [
+        ["Darek",  "Czesiu", ""],
+        ["Darek",  "Gibi",   ""],
+        ["Darek",  "Rudy",   ""],
+        ["Darek",  "Marcin", ""],
+        ["Czesiu", "Gibi",   ""],
+        ["Czesiu", "Rudy",   ""],
+        ["Czesiu", "Marcin", ""],
+        ["Gibi",   "Rudy",   ""],
+        ["Gibi",   "Marcin", ""],
+        ["Rudy",   "Marcin", ""]
+      ],
+      "tiebreakers": []
+    }
+  ]
+}

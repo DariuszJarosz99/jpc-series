@@ -1,0 +1,123 @@
+{
+  "name": "Blok 15",
+  "current": null,
+  "rerolls": { "Darek": 2, "Czesiu": 2, "Gibi": 2, "Rudy": 2, "Marcin": 2 },
+  "expansions": [
+    { "name": "Kalos Starter Set", "logo": "img/logos/kalos-starter-set.png", "cards": 39, "core": true },
+    { "name": "XY", "logo": "img/logos/xy.png", "cards": 146, "core": true },
+    { "name": "Flashfire", "logo": "img/logos/flashfire.png", "cards": 109, "core": true },
+    { "name": "Furious Fists", "logo": "img/logos/furious-fists.png", "cards": 113, "core": true },
+    { "name": "Phantom Forces", "logo": "img/logos/phantom-forces.png", "cards": 122, "core": true },
+    { "name": "Primal Clash", "logo": "img/logos/primal-clash.png", "cards": 164, "core": true },
+    { "name": "Double Crisis", "logo": "img/logos/double-crisis.png", "cards": 34, "core": true },
+    { "name": "Roaring Skies", "logo": "img/logos/roaring-skies.png", "cards": 110, "core": true },
+    {
+      "name": "Ancient Origins",
+      "logo": "img/logos/ancient-origins.png",
+      "cards": 100,
+      "matches": [
+        ["Darek",  "Czesiu", ""],
+        ["Darek",  "Gibi",   ""],
+        ["Darek",  "Rudy",   ""],
+        ["Darek",  "Marcin", ""],
+        ["Czesiu", "Gibi",   ""],
+        ["Czesiu", "Rudy",   ""],
+        ["Czesiu", "Marcin", ""],
+        ["Gibi",   "Rudy",   ""],
+        ["Gibi",   "Marcin", ""],
+        ["Rudy",   "Marcin", ""]
+      ],
+      "tiebreakers": []
+    },
+    {
+      "name": "BREAKthrough",
+      "logo": "img/logos/breakthrough.png",
+      "cards": 164,
+      "matches": [
+        ["Darek",  "Czesiu", ""],
+        ["Darek",  "Gibi",   ""],
+        ["Darek",  "Rudy",   ""],
+        ["Darek",  "Marcin", ""],
+        ["Czesiu", "Gibi",   ""],
+        ["Czesiu", "Rudy",   ""],
+        ["Czesiu", "Marcin", ""],
+        ["Gibi",   "Rudy",   ""],
+        ["Gibi",   "Marcin", ""],
+        ["Rudy",   "Marcin", ""]
+      ],
+      "tiebreakers": []
+    },
+    {
+      "name": "BREAKpoint",
+      "logo": "img/logos/breakpoint.png",
+      "cards": 123,
+      "matches": [
+        ["Darek",  "Czesiu", ""],
+        ["Darek",  "Gibi",   ""],
+        ["Darek",  "Rudy",   ""],
+        ["Darek",  "Marcin", ""],
+        ["Czesiu", "Gibi",   ""],
+        ["Czesiu", "Rudy",   ""],
+        ["Czesiu", "Marcin", ""],
+        ["Gibi",   "Rudy",   ""],
+        ["Gibi",   "Marcin", ""],
+        ["Rudy",   "Marcin", ""]
+      ],
+      "tiebreakers": []
+    },
+    {
+      "name": "Generations",
+      "logo": "img/logos/generations.png",
+      "cards": 115,
+      "matches": [
+        ["Darek",  "Czesiu", ""],
+        ["Darek",  "Gibi",   ""],
+        ["Darek",  "Rudy",   ""],
+        ["Darek",  "Marcin", ""],
+        ["Czesiu", "Gibi",   ""],
+        ["Czesiu", "Rudy",   ""],
+        ["Czesiu", "Marcin", ""],
+        ["Gibi",   "Rudy",   ""],
+        ["Gibi",   "Marcin", ""],
+        ["Rudy",   "Marcin", ""]
+      ],
+      "tiebreakers": []
+    },
+    {
+      "name": "Fates Collide",
+      "logo": "img/logos/fates-collide.png",
+      "cards": 125,
+      "matches": [
+        ["Darek",  "Czesiu", ""],
+        ["Darek",  "Gibi",   ""],
+        ["Darek",  "Rudy",   ""],
+        ["Darek",  "Marcin", ""],
+        ["Czesiu", "Gibi",   ""],
+        ["Czesiu", "Rudy",   ""],
+        ["Czesiu", "Marcin", ""],
+        ["Gibi",   "Rudy",   ""],
+        ["Gibi",   "Marcin", ""],
+        ["Rudy",   "Marcin", ""]
+      ],
+      "tiebreakers": []
+    },
+    {
+      "name": "Steam Siege",
+      "logo": "img/logos/steam-siege.png",
+      "cards": 116,
+      "matches": [
+        ["Darek",  "Czesiu", ""],
+        ["Darek",  "Gibi",   ""],
+        ["Darek",  "Rudy",   ""],
+        ["Darek",  "Marcin", ""],
+        ["Czesiu", "Gibi",   ""],
+        ["Czesiu", "Rudy",   ""],
+        ["Czesiu", "Marcin", ""],
+        ["Gibi",   "Rudy",   ""],
+        ["Gibi",   "Marcin", ""],
+        ["Rudy",   "Marcin", ""]
+      ],
+      "tiebreakers": []
+    }
+  ]
+}

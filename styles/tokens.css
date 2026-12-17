@@ -1,0 +1,17 @@
+/* Design tokens: colors, fonts, radii. Change the theme here. */
+:root {
+  --bg: #070b17; --bg2: #0d1426; --panel: #111a31; --panel2: #16213d; --inset: #0c1222;
+  --line: #22304f; --line-strong: #3a4c78; --ball: #34446a;
+  --text: #e8edf7; --muted: #8a97b4; --faint: #3d4a68;
+  --yellow: #ffcb05; --blue: #3b6fe0; --red: #e3350d;
+  --gold: #ffcb05; --silver: #c7d0df; --bronze: #d08a4e;
+  --pos: #5fd38d; --neg: #ef6b5b;
+
+  --font-body: Inter, system-ui, sans-serif;
+  --font-display: "Barlow Condensed", sans-serif;
+
+  --radius-sm: 6px; --radius: 8px; --radius-md: 10px; --radius-lg: 12px;
+  --content-width: 1200px;
+  --exp-height: 62px; /* one row of the expansion list */
+  --bp-sm: 860px; /* informational only: media queries cannot read custom properties */
+}

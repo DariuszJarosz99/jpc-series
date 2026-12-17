@@ -1,0 +1,88 @@
+{
+  "name": "Blok 10",
+  "current": null,
+  "rerolls": { "Darek": 1, "Czesiu": 1, "Gibi": 1, "Rudy": 1, "Marcin": 1 },
+  "expansions": [
+    { "name": "Majestic Dawn", "logo": "img/logos/majestic-dawn.png", "cards": 100, "core": true },
+    { "name": "Legends Awakened", "logo": "img/logos/legends-awakened.png", "cards": 146, "core": true },
+    { "name": "Stormfront", "logo": "img/logos/stormfront.png", "cards": 106, "core": true },
+    { "name": "Platinum", "logo": "img/logos/platinum.png", "cards": 133, "core": true },
+    { "name": "Rising Rivals", "logo": "img/logos/rising-rivals.png", "cards": 120, "core": true },
+    { "name": "Supreme Victors", "logo": "img/logos/supreme-victors.png", "cards": 153, "core": true },
+    { "name": "Arceus", "logo": "img/logos/arceus.png", "cards": 111, "core": true },
+    { "name": "HeartGold & SoulSilver", "logo": "", "cards": 124, "core": true },
+    { "name": "Unleashed", "logo": "img/logos/unleashed.png", "cards": 96, "core": true },
+    {
+      "name": "Undaunted",
+      "logo": "img/logos/undaunted.png",
+      "cards": 91,
+      "matches": [
+        ["Darek",  "Czesiu", ""],
+        ["Darek",  "Gibi",   ""],
+        ["Darek",  "Rudy",   ""],
+        ["Darek",  "Marcin", ""],
+        ["Czesiu", "Gibi",   ""],
+        ["Czesiu", "Rudy",   ""],
+        ["Czesiu", "Marcin", ""],
+        ["Gibi",   "Rudy",   ""],
+        ["Gibi",   "Marcin", ""],
+        ["Rudy",   "Marcin", ""]
+      ],
+      "tiebreakers": []
+    },
+    {
+      "name": "Triumphant",
+      "logo": "img/logos/triumphant.png",
+      "cards": 103,
+      "matches": [
+        ["Darek",  "Czesiu", ""],
+        ["Darek",  "Gibi",   ""],
+        ["Darek",  "Rudy",   ""],
+        ["Darek",  "Marcin", ""],
+        ["Czesiu", "Gibi",   ""],
+        ["Czesiu", "Rudy",   ""],
+        ["Czesiu", "Marcin", ""],
+        ["Gibi",   "Rudy",   ""],
+        ["Gibi",   "Marcin", ""],
+        ["Rudy",   "Marcin", ""]
+      ],
+      "tiebreakers": []
+    },
+    {
+      "name": "Call of Legends",
+      "logo": "img/logos/call-of-legends.png",
+      "cards": 106,
+      "matches": [
+        ["Darek",  "Czesiu", ""],
+        ["Darek",  "Gibi",   ""],
+        ["Darek",  "Rudy",   ""],
+        ["Darek",  "Marcin", ""],
+        ["Czesiu", "Gibi",   ""],
+        ["Czesiu", "Rudy",   ""],
+        ["Czesiu", "Marcin", ""],
+        ["Gibi",   "Rudy",   ""],
+        ["Gibi",   "Marcin", ""],
+        ["Rudy",   "Marcin", ""]
+      ],
+      "tiebreakers": []
+    },
+    {
+      "name": "Black & White",
+      "logo": "img/logos/black-and-white.png",
+      "cards": 115,
+      "matches": [
+        ["Darek",  "Czesiu", ""],
+        ["Darek",  "Gibi",   ""],
+        ["Darek",  "Rudy",   ""],
+        ["Darek",  "Marcin", ""],
+        ["Czesiu", "Gibi",   ""],
+        ["Czesiu", "Rudy",   ""],
+        ["Czesiu", "Marcin", ""],
+        ["Gibi",   "Rudy",   ""],
+        ["Gibi",   "Marcin", ""],
+        ["Rudy",   "Marcin", ""]
+      ],
+      "tiebreakers": []
+    }
+  ]
+}

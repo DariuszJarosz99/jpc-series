@@ -1,0 +1,105 @@
+{
+  "name": "Blok 19",
+  "current": null,
+  "rerolls": { "Darek": 1, "Czesiu": 1, "Gibi": 1, "Rudy": 1, "Marcin": 1 },
+  "expansions": [
+    { "name": "Ultra Prism", "logo": "img/logos/ultra-prism.png", "cards": 173, "core": true },
+    { "name": "Forbidden Light", "logo": "img/logos/forbidden-light.png", "cards": 146, "core": true },
+    { "name": "Celestial Storm", "logo": "img/logos/celestial-storm.png", "cards": 183, "core": true },
+    { "name": "Dragon Majesty", "logo": "img/logos/dragon-majesty.png", "cards": 78, "core": true },
+    { "name": "Lost Thunder", "logo": "img/logos/lost-thunder.png", "cards": 236, "core": true },
+    { "name": "Team Up", "logo": "img/logos/team-up.png", "cards": 196, "core": true },
+    { "name": "Detective Pikachu", "logo": "img/logos/detective-pikachu.png", "cards": 18, "core": true },
+    { "name": "Unbroken Bonds", "logo": "img/logos/unbroken-bonds.png", "cards": 234, "core": true },
+    {
+      "name": "Unified Minds",
+      "logo": "img/logos/unified-minds.png",
+      "cards": 258,
+      "matches": [
+        ["Darek",  "Czesiu", ""],
+        ["Darek",  "Gibi",   ""],
+        ["Darek",  "Rudy",   ""],
+        ["Darek",  "Marcin", ""],
+        ["Czesiu", "Gibi",   ""],
+        ["Czesiu", "Rudy",   ""],
+        ["Czesiu", "Marcin", ""],
+        ["Gibi",   "Rudy",   ""],
+        ["Gibi",   "Marcin", ""],
+        ["Rudy",   "Marcin", ""]
+      ],
+      "tiebreakers": []
+    },
+    {
+      "name": "Hidden Fates",
+      "logo": "img/logos/hidden-fates.png",
+      "cards": 163,
+      "matches": [
+        ["Darek",  "Czesiu", ""],
+        ["Darek",  "Gibi",   ""],
+        ["Darek",  "Rudy",   ""],
+        ["Darek",  "Marcin", ""],
+        ["Czesiu", "Gibi",   ""],
+        ["Czesiu", "Rudy",   ""],
+        ["Czesiu", "Marcin", ""],
+        ["Gibi",   "Rudy",   ""],
+        ["Gibi",   "Marcin", ""],
+        ["Rudy",   "Marcin", ""]
+      ],
+      "tiebreakers": []
+    },
+    {
+      "name": "Cosmic Eclipse",
+      "logo": "img/logos/cosmic-eclipse.png",
+      "cards": 271,
+      "matches": [
+        ["Darek",  "Czesiu", ""],
+        ["Darek",  "Gibi",   ""],
+        ["Darek",  "Rudy",   ""],
+        ["Darek",  "Marcin", ""],
+        ["Czesiu", "Gibi",   ""],
+        ["Czesiu", "Rudy",   ""],
+        ["Czesiu", "Marcin", ""],
+        ["Gibi",   "Rudy",   ""],
+        ["Gibi",   "Marcin", ""],
+        ["Rudy",   "Marcin", ""]
+      ],
+      "tiebreakers": []
+    },
+    {
+      "name": "Sword & Shield",
+      "logo": "img/logos/sword-and-shield.png",
+      "cards": 216,
+      "matches": [
+        ["Darek",  "Czesiu", ""],
+        ["Darek",  "Gibi",   ""],
+        ["Darek",  "Rudy",   ""],
+        ["Darek",  "Marcin", ""],
+        ["Czesiu", "Gibi",   ""],
+        ["Czesiu", "Rudy",   ""],
+        ["Czesiu", "Marcin", ""],
+        ["Gibi",   "Rudy",   ""],
+        ["Gibi",   "Marcin", ""],
+        ["Rudy",   "Marcin", ""]
+      ],
+      "tiebreakers": []
+    },
+    {
+      "name": "Rebel Clash",
+      "logo": "img/logos/rebel-clash.png",
+      "cards": 209,
+      "matches": [
+        ["Darek",  "Czesiu", ""],
+        ["Darek",  "Gibi",   ""],
+        ["Darek",  "Rudy",   ""],
+        ["Darek",  "Marcin", ""],
+        ["Czesiu", "Gibi",   ""],
+        ["Czesiu", "Rudy",   ""],
+        ["Czesiu", "Marcin", ""],
+        ["Gibi",   "Rudy",   ""],
+        ["Gibi",   "Marcin", ""],
+        ["Rudy",   "Marcin", ""]
+      ],
+      "tiebreakers": []
+    }
+  ]
+}
