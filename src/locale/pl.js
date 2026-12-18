@@ -14,7 +14,7 @@ export const t = {
   status: { played: "Rozegrany", current: "Aktualny", upcoming: "Wkrótce", core: "Core" },
   expansions: {
     listTitle: "Dodatki w bloku",
-    showMatches: "Zobacz mecze",
+    showMatches: "Zobacz pojedynki",
     locked: "Jeszcze niedostępny",
     core: "Karty core · bez punktacji",
     setSize: (cards, packs) => `${cards} ${plural(cards, ["karta", "karty", "kart"])} · ${packs} ${plural(packs, ["paczka", "paczki", "paczek"])}`,
@@ -27,10 +27,10 @@ export const t = {
   closedBlock: { label: "Blok zamknięty · Zwycięzca", meta: "Blok zamknięty", noWinner: "—" },
   expansionResult: { title: "Wynik dodatku", liveTitle: "Tabela dodatku · w trakcie" },
   matches: {
-    title: "Mecze",
+    title: "Pojedynki",
     tiebreakers: "Dogrywki",
     back: "Punktacja bloku",
-    progress: (done, total, format) => `${done} / ${total} meczów · ${format}`,
+    progress: (done, total, format) => `${done} / ${total} ${plural(total, ["pojedynek", "pojedynki", "pojedynków"])} · ${format}`,
     pending: "Do rozegrania",
   },
   errors: {
