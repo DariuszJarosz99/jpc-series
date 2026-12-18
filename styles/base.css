@@ -15,4 +15,5 @@ button { font: inherit; }
 @media (max-width: 860px) { .hide-sm { display: none; } }
 .data-warnings { position: relative; z-index: 60; background: #3a1d0d; border-bottom: 2px solid var(--red); color: #ffd9c9;
   padding: 10px 20px; font-size: .85rem; }
+.data-warnings summary { cursor: pointer; }
 .data-warnings ul { margin: 6px 0 0 18px; }

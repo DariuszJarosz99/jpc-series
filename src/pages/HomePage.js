@@ -12,10 +12,10 @@ import { rewardsFrom } from "../lib/scoring.js";
  */
 export function renderHomePage(root, data, previous = null) {
   const { season, blocks, currentBlockIndex } = data;
-  const { players, rules } = season;
+  const { rules } = season;
   // How many expansions fit at once: rotation slots and the minimum height of the expansion list
   const visibleExpansions = season.visibleExpansions ?? season.maxExpansionsPerBlock ?? 8;
-  const ctx = { players, rewards: rewardsFrom(season), format: season.format, visibleExpansions };
+  const ctx = { rewards: rewardsFrom(season), format: season.format, visibleExpansions };
 
   // The rotation and the tab opened on load both follow the current block
   const currentBlock = blocks[currentBlockIndex];

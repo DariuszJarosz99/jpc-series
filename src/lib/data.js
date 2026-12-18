@@ -13,8 +13,17 @@
 // An empty score ("") means the match has not been played yet.
 // "tiebreakers" holds extra duels (same format) played to break a tie in an expansion;
 // the block file can have its own "tiebreakers" for a tie in the block standings.
+//
+// A result is only counted when it is correct: a known player on both sides and a score that fits
+// the format (e.g. "2:0" or "2:1" in BO3). Anything else (typo, "2-1", "1:1", "3:0") stays
+// "not played" and shows up in the data warnings, so a typo never gives someone a win.
+// If the same pair is listed twice in an expansion, only its first result counts.
+//
+// Players of a block = the players from season.json who appear in that block's matches.
+// A newcomer added to season.json only joins the blocks whose file lists their pairs,
+// so older blocks keep their results.
 
-import { validate } from "./validate.js";
+import { validate, isValidResult } from "./validate.js";
 import { isComplete, boosterPacks, DEFAULT_BOX } from "./scoring.js";
 
 /**
@@ -35,10 +44,32 @@ function parseJson(text, path) {
   }
 }
 
-/** Keeps matches that have a score (an empty score "" means not played yet). */
-const playedOnly = (list) => (list || [])
-  .filter((m) => Array.isArray(m) && String(m[2] ?? "").trim() !== "")
-  .map(([a, b, score]) => ({ a, b, score: String(score).trim() }));
+/**
+ * Keeps correct, played results (an empty score "" means not played yet; see isValidResult).
+ * With `unique`, a pair listed more than once counts only with its first result.
+ */
+function playedOnly(list, { known, format, unique = false }) {
+  const seen = new Set();
+  const out = [];
+  for (const m of list || []) {
+    if (!isValidResult(m, known, format)) continue;
+    const [a, b, score] = m;
+    const key = [a, b].sort().join("|");
+    if (unique && seen.has(key)) continue;
+    seen.add(key);
+    out.push({ a, b, score: String(score).trim() });
+  }
+  return out;
+}
+
+/** Players of a block: season players who appear in its matches (all season players if it has none yet). */
+function blockPlayers(block, seasonPlayers) {
+  const named = new Set();
+  block.expansions.filter((e) => !e.core).forEach((e) =>
+    (e.matches || []).forEach((m) => { if (Array.isArray(m)) { named.add(m[0]); named.add(m[1]); } }));
+  const players = seasonPlayers.filter((p) => named.has(p));
+  return players.length ? players : seasonPlayers;
+}
 
 /**
  * Expansion statuses:
@@ -56,15 +87,18 @@ function statusFor(index, block, complete) {
 }
 
 /** Turns a block file into the shape the components use. */
-function buildBlock(id, block, players, box) {
+function buildBlock(id, block, season) {
+  const box = season.box || DEFAULT_BOX;
+  const players = blockPlayers(block, season.players);
+  const rules = { known: new Set(players), format: season.format };
   const expansions = block.expansions.map((e, index) => {
     const expansion = {
       name: e.name,
       logo: e.logo || "",
       cards: e.cards ?? null,
       packs: boosterPacks(e.cards, box),
-      matches: playedOnly(e.matches),
-      tiebreakers: playedOnly(e.tiebreakers),
+      matches: playedOnly(e.matches, { ...rules, unique: true }),
+      tiebreakers: playedOnly(e.tiebreakers, rules),
     };
     return { ...expansion, status: statusFor(index, block, isComplete(expansion, players)) };
   });
@@ -72,7 +106,7 @@ function buildBlock(id, block, players, box) {
   const scored = expansions.filter((e) => e.status !== "core");
   const closed = Boolean(block.finished) ||
     (!block.current && scored.length > 0 && scored.every((e) => e.status === "played"));
-  return { id, name: block.name, expansions, closed, rerolls: block.rerolls || null, tiebreakers: playedOnly(block.tiebreakers) };
+  return { id, name: block.name, players, expansions, closed, rerolls: block.rerolls || null, tiebreakers: playedOnly(block.tiebreakers, rules) };
 }
 
 /**
@@ -107,7 +141,7 @@ export async function loadData() {
   });
 
   const warnings = validate({ season, blocks: rawBlocks });
-  const blocks = rawBlocks.map(({ id, block }) => buildBlock(id, block, season.players, season.box || DEFAULT_BOX));
+  const blocks = rawBlocks.map(({ id, block }) => buildBlock(id, block, season));
 
   return {
     season, blocks, currentBlockIndex: findCurrentBlock(blocks), warnings,

@@ -48,7 +48,9 @@ Komponent to funkcja `(props) => html\`...\``, a zachowanie organizmu jest w oso
   mniej kart = proporcjonalnie mniej paczek, zaokrąglone w górę (np. 66 kart → 24 paczki).
 - `visibleExpansions` (8) – ile dodatków mieści się naraz w rotacji na górze i jak wysoka jest co najmniej lista dodatków.
   Blok może mieć dowolnie dużo dodatków: przy większej liczbie rotacja dostaje strzałki w lewo/prawo, a lista się wydłuża.
-- `players` – lista graczy. Imiona muszą się zgadzać z tymi w meczach.
+- `players` – lista wszystkich graczy sezonu. Imiona muszą się zgadzać z tymi w pojedynkach.
+  W bloku grają ci gracze, których pary są wpisane w pliku bloku. Nowy gracz dołącza od kolejnego bloku:
+  dopisz go tutaj i wpisz jego pary tylko w nowym bloku, a starsze bloki zostaną bez zmian.
 - `blocks` – lista plików bloków w kolejności zakładek, np. `["block-1", "block-2"]`.
 - `rules` – zasady jako jeden dokument:
   - `intro` – wstęp (tekst albo lista akapitów),
@@ -118,9 +120,12 @@ przy większej liczbie pojawiają się strzałki do przewijania, a na start wida
 Logika jest w `src/lib/scoring.js`.
 
 ### Sprawdzanie pomyłek
-Przy podglądzie lokalnym (localhost) na górze strony pojawia się czerwony pasek „Data warnings”, jeśli w danych
-jest literówka: nieznany gracz, zła nazwa w `current`, zły format wyniku, remis, zdublowany mecz itp.
-Na GitHub Pages te ostrzeżenia są tylko w konsoli przeglądarki (F12).
+Jeśli w danych jest pomyłka (nieznany gracz, zła nazwa w `current`, zły wynik jak `"2-1"`, `"1:1"` czy `"3:0"`,
+zdublowana para itp.), na górze strony – także na GitHub Pages – pojawia się czerwony pasek „Uwaga: w danych są błędy”.
+Po kliknięciu „Szczegóły” widać listę (po angielsku, z nazwą pliku i dodatku).
+- Błędny wynik albo pojedynek z nieznanym graczem **nie jest liczony** (pokazuje się jako „Do rozegrania”),
+  więc literówka nigdy nie daje nikomu wygranej.
+- Gdy ta sama para jest wpisana dwa razy, liczy się tylko **pierwszy** wpis.
 
 ### Automatyczne odświeżanie
 Otwarta strona sama pobiera dane co **60 sekund** i od razu po powrocie na kartę przeglądarki,

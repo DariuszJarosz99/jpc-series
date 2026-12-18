@@ -4,6 +4,21 @@
 const SCORE = /^\d+:\d+$/;
 const WINS_NEEDED = { BO1: 1, BO3: 2, BO5: 3 };
 
+/**
+ * True for a played result that can be counted: ["A", "B", "2:1"] with two different known players
+ * and a score that fits the format (no draw; the winner has exactly the wins the format needs).
+ * Empty scores (not played) and anything malformed return false.
+ */
+export function isValidResult(match, known, format) {
+  if (!Array.isArray(match) || match.length !== 3) return false;
+  const [a, b, raw] = match;
+  const score = String(raw ?? "").trim();
+  if (!known.has(a) || !known.has(b) || a === b || !SCORE.test(score)) return false;
+  const [sa, sb] = score.split(":").map(Number);
+  const needed = WINS_NEEDED[format];
+  return sa !== sb && (!needed || Math.max(sa, sb) === needed);
+}
+
 export function validate({ season, blocks }) {
   const warnings = [];
   const known = new Set(season.players);
@@ -48,7 +63,7 @@ export function validate({ season, blocks }) {
       [a, b].forEach((p) => { if (!known.has(p)) warnings.push(`${at}: unknown player "${p}" (check "players" in data/season.json).`); });
       if (a === b) warnings.push(`${at}: "${a}" plays against themselves.`);
       const key = [a, b].sort().join("|");
-      if (noDuplicates && seen.has(key)) warnings.push(`${at}: match ${a} vs ${b} is listed twice.`);
+      if (noDuplicates && seen.has(key)) warnings.push(`${at}: match ${a} vs ${b} is listed twice (only the first one counts).`);
       seen.add(key);
       if (score === "") continue; // not played yet
       if (!SCORE.test(score)) { warnings.push(`${at}: bad score "${score}" (${a} vs ${b}), expected e.g. "2:1".`); continue; }

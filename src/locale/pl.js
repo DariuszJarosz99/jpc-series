@@ -33,6 +33,10 @@ export const t = {
     progress: (done, total, format) => `${done} / ${total} ${plural(total, ["pojedynek", "pojedynki", "pojedynków"])} · ${format}`,
     pending: "Do rozegrania",
   },
+  dataWarnings: {
+    title: (n) => `Uwaga: w danych ${n === 1 ? "jest 1 błąd" : `są błędy (${n})`}. Błędne wyniki nie są liczone, dopóki nie zostaną poprawione.`,
+    details: "Szczegóły",
+  },
   errors: {
     load: "Nie udało się wczytać danych sezonu.",
     fileProtocol: "Otwórz stronę przez serwer (patrz README), nie bezpośrednio z dysku.",

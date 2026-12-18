@@ -4,7 +4,6 @@ import { renderHomePage } from "./pages/HomePage.js";
 import { t } from "./locale/pl.js";
 
 const root = document.getElementById("app");
-const isLocal = ["localhost", "127.0.0.1", ""].includes(location.hostname);
 
 let page = null;     // controller of the rendered page (null until the first good load)
 let current = null;  // data shown on the page
@@ -38,18 +37,20 @@ function showError(err) {
   root.replaceChildren(p);
 }
 
+/**
+ * Data mistakes (typos, bad scores, duplicated pairs) are shown to everyone as a short bar above the page,
+ * with the full list folded under "Szczegóły". The wrong results are not counted until they are fixed.
+ */
 function showWarnings(list) {
   document.querySelector(".data-warnings")?.remove();
   if (!list.length) return;
   console.warn("Data warnings:\n- " + list.join("\n- "));
-  // During local preview, show warnings on the page so typos are caught before publishing
-  if (!isLocal) return;
-  const box = document.createElement("div");
+  const box = document.createElement("details");
   box.className = "data-warnings";
-  const title = document.createElement("strong");
-  title.textContent = "Data warnings (shown only on localhost)";
+  const summary = document.createElement("summary");
+  summary.textContent = `${t.dataWarnings.title(list.length)} ${t.dataWarnings.details}`;
   const ul = document.createElement("ul");
   list.forEach((w) => { const li = document.createElement("li"); li.textContent = w; ul.append(li); });
-  box.append(title, ul);
+  box.append(summary, ul);
   document.body.prepend(box);
 }

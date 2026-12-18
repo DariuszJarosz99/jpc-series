@@ -8,7 +8,7 @@ export const BlockPanel = ({ block, index, selected, ctx }) =>
   html`<div class="tab-panel" role="tabpanel" id="panel-${index}" aria-labelledby="tab-${index}" data-block="${index}" ${selected ? "" : html`hidden`}>
     <div class="block-grid">
       ${ExpansionList({ expansions: block.expansions, minRows: ctx.visibleExpansions })}
-      <div class="view">${StandingsTable({ block, players: ctx.players, rewards: ctx.rewards })}</div>
+      <div class="view">${StandingsTable({ block, players: block.players, rewards: ctx.rewards })}</div>
     </div>
   </div>`;
 
@@ -31,12 +31,12 @@ export function bindBlockPanel(panel, block, ctx) {
 
   const showStandings = () => {
     items().forEach((x) => x.classList.remove("is-selected"));
-    show(StandingsTable({ block, players: ctx.players, rewards: ctx.rewards }));
+    show(StandingsTable({ block, players: block.players, rewards: ctx.rewards }));
   };
 
   const showExpansion = (item) => {
     items().forEach((x) => x.classList.toggle("is-selected", x === item));
-    show(MatchList({ expansion: block.expansions[item.dataset.expansion], players: ctx.players, format: ctx.format, rewards: ctx.rewards }));
+    show(MatchList({ expansion: block.expansions[item.dataset.expansion], players: block.players, format: ctx.format, rewards: ctx.rewards }));
   };
 
   panel.addEventListener("click", (e) => {
