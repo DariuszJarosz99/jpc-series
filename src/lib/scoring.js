@@ -74,6 +74,9 @@ function winsOf(list, players) {
   return into;
 }
 
+/** Alphabetical order of player names (Polish rules), used only to list tied players. */
+const byName = (a, b) => a.player.localeCompare(b.player, "pl");
+
 /** Assigns places in a sorted list; rows that are `level` with the previous one share its place (1, 2, 2, 4). */
 function withSharedPlaces(rows, level) {
   const out = [];
@@ -95,7 +98,7 @@ export function isComplete(expansion, players) {
 /**
  * Table of one expansion. Only match wins count (2:0 and 2:1 are both one win);
  * tiebreaker duels (expansion.tiebreakers) separate players with the same number of wins.
- * Players still level share a place, and each earns that place's points and packs.
+ * Players still level share a place (listed alphabetically), and each earns that place's points and packs.
  */
 export function expansionRanking(expansion, players, rewards = DEFAULT_REWARDS) {
   const wins = winsOf(expansion.matches, players);
@@ -103,7 +106,7 @@ export function expansionRanking(expansion, players, rewards = DEFAULT_REWARDS) 
 
   const rows = players
     .map((p) => ({ player: p, wins: wins[p], tiebreakWins: tiebreakWins[p] }))
-    .sort((a, b) => b.wins - a.wins || b.tiebreakWins - a.tiebreakWins);
+    .sort((a, b) => b.wins - a.wins || b.tiebreakWins - a.tiebreakWins || byName(a, b));
   const level = (a, b) => a.wins === b.wins && a.tiebreakWins === b.tiebreakWins;
   return withSharedPlaces(rows, level).map((r) => ({
     ...r,
@@ -115,7 +118,7 @@ export function expansionRanking(expansion, players, rewards = DEFAULT_REWARDS) 
 /**
  * Block standings: sum of placement points (and compensation packs) from every finished (fully played) expansion.
  * Players with equal points play tiebreaker duels (block.tiebreakers); until they do, they share a place.
- * Inside a shared place the list is ordered by better places, then total match wins (display only).
+ * Players sharing a place are listed alphabetically.
  */
 export function standings(block, players, rewards = DEFAULT_REWARDS) {
   const table = Object.fromEntries(players.map((p) => [p, { player: p, points: 0, packs: 0, wins: 0, places: [] }]));
@@ -130,14 +133,8 @@ export function standings(block, players, rewards = DEFAULT_REWARDS) {
     }));
   const tiebreakWins = winsOf(block.tiebreakers, players);
   Object.values(table).forEach((row) => { row.tiebreakWins = tiebreakWins[row.player]; });
-  const bestPlaces = (p) => [...p.places].sort((x, y) => x - y);
-  const sorted = Object.values(table).sort((a, b) => {
-    if (b.points !== a.points) return b.points - a.points;
-    if (b.tiebreakWins !== a.tiebreakWins) return b.tiebreakWins - a.tiebreakWins;
-    const pa = bestPlaces(a), pb = bestPlaces(b);
-    for (let i = 0; i < Math.min(pa.length, pb.length); i++) if (pa[i] !== pb[i]) return pa[i] - pb[i];
-    return b.wins - a.wins;
-  });
+  const sorted = Object.values(table)
+    .sort((a, b) => b.points - a.points || b.tiebreakWins - a.tiebreakWins || byName(a, b));
   // Equal points and no tiebreaker between them = same place in the block table
   return withSharedPlaces(sorted, (a, b) => a.points === b.points && a.tiebreakWins === b.tiebreakWins);
 }
