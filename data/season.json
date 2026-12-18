@@ -39,7 +39,8 @@
     "Marcin"
   ],
   "blocks": [
-    "block-1"
+    "block-1",
+    "block-4"
   ],
   "rules": {
     "intro": [
